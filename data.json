@@ -1,8 +1,8 @@
 {
  "date": "Saturday 28 November 2026",
- "generated_at": "11:29 UTC",
+ "generated_at": "19:05 UTC",
  "error": null,
- "total_stories": 66,
+ "total_stories": 69,
  "fx": {
   "pair": "EUR/MAD",
   "rate": 10.995,
@@ -16,28 +16,34 @@
    "note": null,
    "clusters": [
     {
-     "label": "Inkling · Mini",
+     "label": "Gguf · Inkling",
      "articles": [
       {
-       "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF · 307 ♥",
+       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+       "source": "Hacker News",
+       "published_at": "2026-11-28 11:57"
+      },
+      {
+       "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF · 336 ♥",
        "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
        "source": "HF new models",
        "published_at": "2026-11-26 13:01"
       },
       {
-       "title": "strata-engine/Inkling-2-Mini-Strata · 312 ♥",
-       "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF · 696 ♥",
+       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
        "source": "HF new models",
-       "published_at": "2026-11-21 18:46"
+       "published_at": "2026-11-24 16:32"
       },
       {
-       "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF · 1052 ♥",
+       "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF · 1066 ♥",
        "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
        "source": "HF new models",
        "published_at": "2026-11-20 20:42"
       },
       {
-       "title": "unsloth/Inkling-2-Mini-GGUF · 1631 ♥",
+       "title": "unsloth/Inkling-2-Mini-GGUF · 1659 ♥",
        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
        "source": "HF new models",
        "published_at": "2026-11-20 13:09"
@@ -45,36 +51,19 @@
      ]
     },
     {
-     "label": "Faster",
+     "label": "Model",
      "articles": [
+      {
+       "title": "Silently degrading the model's capabilities IS sabotage",
+       "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+       "source": "Hacker News",
+       "published_at": "2026-11-28 15:55"
+      },
       {
        "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
        "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
        "source": "Hacker News",
        "published_at": "2026-11-27 23:06"
-      },
-      {
-       "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-       "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-       "source": "HuggingFace",
-       "published_at": "2026-11-26 05:05"
-      }
-     ]
-    },
-    {
-     "label": "Stop",
-     "articles": [
-      {
-       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-       "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-       "source": "Hacker News",
-       "published_at": "2026-11-27 19:42"
-      },
-      {
-       "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-       "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-       "source": "Verge AI",
-       "published_at": "2026-11-26 09:54"
       }
      ]
     },
@@ -82,16 +71,34 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "Michael Nielsen took down his book on neural nets",
-       "url": "https://neuralnetworksanddeeplearning.com/",
+       "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+       "url": "https://cs.stanford.edu/~knuth/moratorium.html",
        "source": "Hacker News",
-       "published_at": "2026-11-27 19:31"
+       "published_at": "2026-11-28 17:53"
+      },
+      {
+       "title": "Claude Code sabotage: preliminary benchmarking",
+       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+       "source": "Hacker News",
+       "published_at": "2026-11-28 10:37"
       },
       {
        "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
        "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
        "source": "HuggingFace",
        "published_at": "2026-11-26 11:37"
+      },
+      {
+       "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+       "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+       "source": "Verge AI",
+       "published_at": "2026-11-26 09:54"
+      },
+      {
+       "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+       "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+       "source": "HuggingFace",
+       "published_at": "2026-11-26 05:05"
       },
       {
        "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
@@ -118,28 +125,16 @@
        "published_at": "2026-11-25 16:00"
       },
       {
-       "title": "GPT 6.2 Astra Solves a Historical Mystery",
-       "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-       "source": "Hacker News",
-       "published_at": "2026-11-25 15:16"
-      },
-      {
-       "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-       "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-       "source": "Verge AI",
-       "published_at": "2026-11-25 14:12"
-      },
-      {
-       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF · 663 ♥",
-       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-       "source": "HF new models",
-       "published_at": "2026-11-24 16:32"
-      },
-      {
-       "title": "kandinskylab/Kandinsky-ImageSR-2.0 · 214 ♥",
+       "title": "kandinskylab/Kandinsky-ImageSR-2.0 · 239 ♥",
        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
        "source": "HF new models",
        "published_at": "2026-11-24 08:51"
+      },
+      {
+       "title": "strata-engine/Inkling-2-Mini-Strata · 328 ♥",
+       "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+       "source": "HF new models",
+       "published_at": "2026-11-21 18:46"
       }
      ]
     }
@@ -156,34 +151,28 @@
      "label": "",
      "articles": [
       {
-       "title": "Racist incidents reported in the Spiegel",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81TFUwdjVRRGhKZVk3OGprdVJ0NVpiRmR3bnBYLWZIYTVMUXBaZlhvbVJUeTc3SzA5M255dXpJY3pkdEF3NVdkcGRLeWhxSmFWZS1ZTTFYMkVaTHp2cEEyelVKbjRCUzNuYTROekR4dkNLZXQ5WEd2ZDNxRWtfdw?oc=5",
-       "source": "UToday",
-       "published_at": "2026-11-27 13:39"
-      },
-      {
        "title": "Vernietiging van AI",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XTWVTLW00eFY1SWRiR0hKa0ZRZEtUWGJrOHo2OS1NWU0tZm9WckhQQ2V5U1V4NEo4Y0JzRFNXSl9SdkJ0U3liRWZtbW5LUHdocDNRcjhzV2V4emVsNUdkQlRKMHRIdw?oc=5",
        "source": "UToday",
        "published_at": "2026-11-26 09:57"
       },
       {
+       "title": "‘Niemand dacht destijds dat het commercieel interessant zou zijn’",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUldObjRSakJ2VXl1MzRLWDQ5OGc4VGJsTFozVFFsdU84cFdUTS1CRy1rdXdlbDhUM1M2ZjdkYjN3Qm12ZzcwVWdjLTdWSHVwVUVQT1hrLV8xQjB0RkFvMDZucnhQN2NnZlZqQXBPNklWSEVNWFYwUURpbTNrYVBfYVdGMndiM2Y5Nk42ZEVQaEkxbFhPd1lKYURBeDQ?oc=5",
+       "source": "UToday",
+       "published_at": "2026-11-23 09:38"
+      },
+      {
        "title": "Anne Olde Loohuis nu definitief directeur Strategie & Beleid",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNajJVYmx4a2p3d0dPeHhVakhETGF3eTJhek9BSjdENWdOLXdoV183bVZXekpYdmgtamRnZjBTSzFlRXFfU3p3ZVgwN0JZaklHNlRBajZ3S1BfWWFXRVZDU0tuMTBZMmw2aUU2dVZ1TE9LOWdGMnk4MGhxSzlYb3pJS3poMjN5dlBaUHV1WEx6aFJCVmVuRFE?oc=5",
        "source": "UToday",
-       "published_at": "2026-11-18 09:00"
+       "published_at": "2026-11-18 08:00"
       },
       {
        "title": "UT’ers kunnen overstap maken naar Linux",
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ycXJNb0xiZ0V2UW9OeGw2eVpWUW9kSXZRUV92azBOVzFNTkRkYTVrQktRLUlVOGNBcjBQTHVjSmlWbnh5OEtya0JTcEhnYkk2d1kzYjI3ZldMb21PMmFUQ2RUYUxnbkFOaEFMUEM2R2dyVDNxUGhvT040OA?oc=5",
        "source": "UToday",
        "published_at": "2026-11-17 08:00"
-      },
-      {
-       "title": "In het nieuwe Joint Robotics Lab komt experiment en expertise samen",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1ZSZTdaWnVsT2JtZEJRMUtkUko2YVZTaUFaaVhfMEhrRDZqOXExdEJpQ0JRQkotWEF1SktmaWp1WmVsWEs0eFhLUk51NHhLYW41Sm55a0RxZy1EYlZyY0taTTFFMVRhcmNYX2xPNDQwb1hLeWpya2NvYkdqeFN1YW4zdk5qSWwzTXpsSVdRRUNocXlPUE9SY0tEZXBuZ0lVQUE?oc=5",
-       "source": "UToday",
-       "published_at": "2026-11-05 08:00"
       },
       {
        "title": "Achtergrond",
@@ -214,6 +203,12 @@
        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbVg5WVlNWkxoeWcyZS1xSjdjam9ab0RGR1hWMXpkTnhBNHR0SUQyaXZVN2Jza016N1JvQmtzdTBjMmhlSE13Y01UaUJtOEdRbUtlNWhVTGc1UTJPRy1NTk5YNHBncEFkVjhMRzNtLVkyNVowMnlJUFF1UUhETEhqUTRTQ18?oc=5",
        "source": "UToday",
        "published_at": "2026-08-25 07:00"
+      },
+      {
+       "title": "Rouwprofessor Lonneke Lenferink: ‘Ik voelde me nooit heel erg thuis op de universiteit’",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaW9yV1BjbmFhVDVrY21qQ3BsOVlDejlnWHQxYWFyYnBCcDctcVUxWmZaeFh1RXlwWlJKYVhwSFJZeU9Sa2hCU0J1WUlQcktHRDNrb1Y2Q25Yc1VPMDFxTnE4c1pHQjZuX2kza1UwTGsteDg4ZDhEX3FpX3dJaXgyNkwxWG56YS15RlEwSjhJamRnRzM5NTczWF9RRnRvd3F5UDM4YXU0NUpqZU0zUGU1aE03YW1vRHlNbFlOS2hJcw?oc=5",
+       "source": "UToday",
+       "published_at": "2026-07-08 07:00"
       }
      ]
     }
@@ -227,36 +222,48 @@
    "note": null,
    "clusters": [
     {
-     "label": "تفاصيل",
+     "label": "المغرب",
      "articles": [
       {
-       "title": "من التجارة الخارجية إلى الصناعة التقليدية .. تفاصيل اختصاصات الوزراء المنتدبين",
-       "url": "https://www.hespress.com/%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%aa%d9%82%d9%84-1847158.html",
+       "title": "المغرب الفاسي يستهل مشوار مجموعات أبطال إفريقيا بهزيمة أمام بيراميدز",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d9%81%d8%a7%d8%b3%d9%8a-%d9%8a%d8%b3%d8%aa%d9%87%d9%84-%d9%85%d8%b4%d9%88%d8%a7%d8%b1-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a7%d8%aa-%d8%a3%d8%a8%d8%b7-1847465.html",
        "source": "Hespress",
-       "published_at": "2026-11-28 11:00"
+       "published_at": "2026-11-28 18:14"
       },
       {
-       "title": "تفاصيل المنح الجامعية وموعد الصرف",
-       "url": "https://www.hespress.com/%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d9%8a%d8%a9-%d9%88%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b5%d8%b1%d9%81-1846962.html",
+       "title": "المغرب يحبط اليمين الإسباني بأوروبا",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%ad%d8%a8%d8%b7-%d8%a7%d9%84%d9%8a%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a-%d8%a8%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-1847274.html",
        "source": "Hespress",
-       "published_at": "2026-11-28 09:36"
+       "published_at": "2026-11-28 17:18"
+      },
+      {
+       "title": "المغرب يجهز منطقتين للصناعة الدفاعية",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%ac%d9%87%d8%b2-%d9%85%d9%86%d8%b7%d9%82%d8%aa%d9%8a%d9%86-%d9%84%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9%d9%8a%d8%a9-1847310.html",
+       "source": "Hespress",
+       "published_at": "2026-11-28 16:41"
+      },
+      {
+       "title": "هند صبري: سينما المغرب مفخرة",
+       "url": "https://www.hespress.com/%d9%87%d9%86%d8%af-%d8%b5%d8%a8%d8%b1%d9%8a-%d8%b3%d9%8a%d9%86%d9%85%d8%a7-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%85%d9%81%d8%ae%d8%b1%d8%a9-1847442.html",
+       "source": "Hespress",
+       "published_at": "2026-11-28 16:20"
       }
      ]
     },
     {
-     "label": "الرقمي",
+     "label": "بين",
      "articles": [
       {
-       "title": "طلبة يرفعون تحدي تطوير الأداء الرقمي",
-       "url": "https://www.hespress.com/%d8%b7%d9%84%d8%a8%d8%a9-%d9%8a%d8%b1%d9%81%d8%b9%d9%88%d9%86-%d8%aa%d8%ad%d8%af%d9%8a-%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%a3%d8%af%d8%a7%d8%a1-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-1847146.html",
+       "title": "بين الماء والمال",
+       "url": "https://www.hespress.com/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d9%85%d8%a7%d9%84-1847233.html",
        "source": "Hespress",
-       "published_at": "2026-11-28 10:50"
+       "published_at": "2026-11-28 18:36"
       },
       {
-       "title": "الأمان يقود المغاربة إلى التسوق الرقمي",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%a3%d9%85%d8%a7%d9%86-%d9%8a%d9%82%d9%88%d8%af-%d8%a7%d9%84%d9%85%d8%ba%d8%a7%d8%b1%d8%a8%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%b1%d9%82%d9%85-1846717.html",
+       "title": "الطماطم تتأرجح بين 2,5 و7,5 دراهم للكيلوغرام بسوق الجملة في البيضاء",
+       "url": "https://www.hespress.com/%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%ac%d9%85%d9%84%d8%a9-%d8%a8%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-%d9%8a%d8%b3%d8%ac%d9%84-%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%a7-1847385.html",
        "source": "Hespress",
-       "published_at": "2026-11-28 09:12"
+       "published_at": "2026-11-28 16:30"
       }
      ]
     },
@@ -281,52 +288,46 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "عدد قتلى قارب للهجرة يرتفع في الكناري",
-       "url": "https://www.hespress.com/%d8%b9%d8%af%d8%af-%d9%82%d8%aa%d9%84%d9%89-%d9%82%d8%a7%d8%b1%d8%a8-%d9%84%d9%84%d9%87%d8%ac%d8%b1%d8%a9-%d9%8a%d8%b1%d8%aa%d9%81%d8%b9-%d9%81%d9%8a-%d8%a7%d9%84%d9%83%d9%86%d8%a7%d8%b1%d9%8a-1847175.html",
+       "title": "ساكنة آيت سولاي تستغيث",
+       "url": "https://www.hespress.com/%d8%b3%d8%a7%d9%83%d9%86%d8%a9-%d8%a2%d9%8a%d8%aa-%d8%b3%d9%88%d9%84%d8%a7%d9%8a-%d8%aa%d8%b3%d8%aa%d8%ba%d9%8a%d8%ab-1847467.html",
        "source": "Hespress",
-       "published_at": "2026-11-28 11:21"
+       "published_at": "2026-11-28 18:57"
       },
       {
-       "title": "الملك يبارك عيد الاستقلال في موريتانيا",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d9%84%d9%83-%d9%8a%d8%a8%d8%a7%d8%b1%d9%83-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d9%81%d9%8a-%d9%85%d9%88%d8%b1%d9%8a%d8%aa%d8%a7%d9%86%d9%8a-1847180.html",
+       "title": "توقيف احترازي يطال أستاذة بالنواصر",
+       "url": "https://www.hespress.com/%d8%aa%d9%88%d9%82%d9%8a%d9%81-%d8%a7%d8%ad%d8%aa%d8%b1%d8%a7%d8%b2%d9%8a-%d9%8a%d8%b7%d8%a7%d9%84-%d8%a3%d8%b3%d8%aa%d8%a7%d8%b0%d8%a9-%d8%a8%d8%a7%d9%84%d9%86%d9%88%d8%a7%d8%b5%d8%b1-1847475.html",
        "source": "Hespress",
-       "published_at": "2026-11-28 11:11"
+       "published_at": "2026-11-28 18:31"
       },
       {
-       "title": "فرنسا على إيقاع تعبئة احتجاجية جديدة",
-       "url": "https://www.hespress.com/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%b9%d9%84%d9%89-%d8%a5%d9%8a%d9%82%d8%a7%d8%b9-%d8%aa%d8%b9%d8%a8%d8%a6%d8%a9-%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-1847162.html",
+       "title": "مطالب بانتخابات فلسطينية مطلع 2027",
+       "url": "https://www.hespress.com/%d8%af%d8%b9%d9%88%d8%a7%d8%aa-%d8%a8%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d8%a9-%d9%85%d8%b7%d9%84%d8%b9-2027-1847454.html",
        "source": "Hespress",
-       "published_at": "2026-11-28 11:05"
+       "published_at": "2026-11-28 18:08"
       },
       {
-       "title": "اختتام قمة \"إفريقيا الزرقاء\"",
-       "url": "https://www.hespress.com/%d8%a7%d8%ae%d8%aa%d8%aa%d8%a7%d9%85-%d9%82%d9%85%d8%a9-%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7-%d8%a7%d9%84%d8%b2%d8%b1%d9%82%d8%a7%d8%a1-2-1847147.html",
+       "title": "\"الناظور غرب المتوسط\" يغري ألميريا",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%86%d8%a7%d8%b8%d9%88%d8%b1-%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d9%85%d8%aa%d9%88%d8%b3%d8%b7-%d9%8a%d8%ba%d8%b1%d9%8a-%d8%a3%d9%84%d9%85%d9%8a%d8%b1%d9%8a%d8%a7-1847302.html",
        "source": "Hespress",
-       "published_at": "2026-11-28 10:42"
+       "published_at": "2026-11-28 17:39"
       },
       {
-       "title": "القضاء البلجيكي يدين المصارع بنصديق بالحبس 4 سنوات في ملف مخدرات",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d8%a7%d9%84%d8%a8%d9%84%d8%ac%d9%8a%d9%83%d9%8a-%d9%8a%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d8%b1%d8%b9-%d8%a8%d9%86%d8%b5%d8%af%d9%8a%d9%82-%d8%a8-1847151.html",
+       "title": "أغلبية مجلس المستشارين تنسق مع لقجع بخصوص تعديلات \"مشروع المالية\"",
+       "url": "https://www.hespress.com/%d8%a3%d8%ba%d9%84%d8%a8%d9%8a%d8%a9-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d8%a7%d8%b1%d9%8a%d9%86-%d8%aa%d9%86%d8%b3%d9%82-%d9%85%d8%b9-%d9%84%d9%82%d8%ac%d8%b9-%d8%a8%d8%ae-1847427.html",
        "source": "Hespress",
-       "published_at": "2026-11-28 10:38"
+       "published_at": "2026-11-28 17:00"
       },
       {
-       "title": "كرة القدم الإفريقية",
-       "url": "https://www.hespress.com/%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d9%85-%d8%a7%d9%84%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a9-2-1846826.html",
+       "title": "مقر \"حزب لوبان\" يتعرض لمداهمة",
+       "url": "https://www.hespress.com/%d9%85%d9%82%d8%b1-%d8%ad%d8%b2%d8%a8-%d9%84%d9%88%d8%a8%d8%a7%d9%86-%d9%8a%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%85%d8%af%d8%a7%d9%87%d9%85%d8%a9-1847428.html",
        "source": "Hespress",
-       "published_at": "2026-11-28 10:30"
+       "published_at": "2026-11-28 16:02"
       },
       {
-       "title": "أزمة التصدير تربك سوق الأفوكا بالمغرب",
-       "url": "https://www.hespress.com/%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%aa%d8%b1%d8%a8%d9%83-%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a3%d9%81%d9%88%d9%83%d8%a7-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1846696.html",
-       "source": "Hespress",
-       "published_at": "2026-11-28 10:15"
-      },
-      {
-       "title": "رغم توضيح الحكومة.. مهنيو المواشي يطالبون بحسم مآل شعيرة نحر الأضاحي",
-       "url": "https://www.hespress.com/%d8%b1%d8%ba%d9%85-%d8%aa%d9%88%d8%b6%d9%8a%d8%ad-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d9%85%d9%87%d9%86%d9%8a%d9%88-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b4%d9%8a-%d9%8a%d8%b7%d8%a7%d9%84%d8%a8-1846989.html",
-       "source": "Hespress",
-       "published_at": "2026-11-28 10:00"
+       "title": "Santé au travail : la BPCO s'invite à la journée de la CMIM",
+       "url": "https://telquel.ma/2026/11/28/sante-au-travail-la-bpco-sinvite-a-la-journee-de-la-cmim_2020416",
+       "source": "TelQuel",
+       "published_at": "2026-11-28 13:51"
       },
       {
        "title": "Concours des enseignants : le ministère revoit le seuil de présélection",
@@ -345,12 +346,6 @@
        "url": "https://telquel.ma/2026/11/27/bourse-de-casablanca-feu-vert-de-lammc-pour-lipo-de-retail-holding_2020337",
        "source": "TelQuel",
        "published_at": "2026-11-27 17:00"
-      },
-      {
-       "title": "La CAF étend la VAR à tous les matchs de poules de ses deux compétitions interclubs",
-       "url": "https://telquel.ma/instant-t/2026/11/27/la-caf-etend-la-var-a-tous-les-matchs-de-poules-de-ses-deux-competitions-interclubs_2020322/",
-       "source": "TelQuel",
-       "published_at": "2026-11-27 16:44"
       }
      ]
     }
@@ -364,19 +359,19 @@
    "note": null,
    "clusters": [
     {
-     "label": "Druk · Onder",
+     "label": "Premierschap · Eisenkot",
      "articles": [
       {
-       "title": "Frankrijk duikt in recessie: kredietstatus onder druk, geld lenen duurder voor Fransen",
-       "url": "https://www.telegraaf.nl/financieel/frankrijk-duikt-in-recessie-kredietstatus-onder-druk-geld-lenen-duurder-voor-fransen/165244029.html",
-       "source": "de Telegraaf",
-       "published_at": "2026-11-28 09:57"
+       "title": "Netanyahu stelt regering voor waarin hij en Eisenkot Israëlisch premierschap delen",
+       "url": "https://www.nu.nl/buitenland/6418127/netanyahu-stelt-regering-voor-waarin-hij-en-eisenkot-israelisch-premierschap-delen.html",
+       "source": "NU.nl",
+       "published_at": "2026-11-28 17:42"
       },
       {
-       "title": "Verkiezingsweekend in Spanje nek-aan-nekrace: linkse premier Pedro Sánchez onder druk na crisis en schandalen",
-       "url": "https://www.telegraaf.nl/buitenland/verkiezingsweekend-in-spanje-nek-aan-nekrace-linkse-premier-pedro-sanchez-onder-druk-na-crisis-en-schandalen/165076147.html",
+       "title": "LIVE | Netanyahu bereid om Eisenkot als eerste aan beurt te laten bij roterend premierschap Israël",
+       "url": "https://www.telegraaf.nl/buitenland/live-netanyahu-bereid-om-eisenkot-als-eerste-aan-beurt-te-laten-bij-roterend-premierschap-israel/165238077.html",
        "source": "de Telegraaf",
-       "published_at": "2026-11-28 09:38"
+       "published_at": "2026-11-28 17:14"
       }
      ]
     },
@@ -385,14 +380,20 @@
      "articles": [
       {
        "title": "'Weren gebruik remigratie is zwichten voor minderheid'",
-       "url": "https://www.telegraaf.nl/podcast/weren-gebruik-remigratie-is-zwichten-voor-minderheid/165217328.html",
+       "url": "https://www.telegraaf.nl/video/weren-gebruik-remigratie-is-zwichten-voor-minderheid/165239228.html",
        "source": "de Telegraaf",
-       "published_at": "2026-11-28 07:13"
+       "published_at": "2026-11-28 18:00"
+      },
+      {
+       "title": "Diana moest zonder ervaring werkgever verdedigen voor de rechter en won ook nog: ’Ging met knikkende knieën naar de rechtbank’",
+       "url": "https://www.telegraaf.nl/financieel/carriere/diana-moest-zonder-ervaring-werkgever-verdedigen-voor-de-rechter-en-won-ook-nog-ging-met-knikkende-knieen-naar-de-rechtbank/165142189.html",
+       "source": "de Telegraaf",
+       "published_at": "2026-11-28 17:07"
       }
      ]
     }
    ],
-   "count": 3
+   "count": 4
   },
   {
    "key": "mideast",
@@ -401,25 +402,48 @@
    "note": null,
    "clusters": [
     {
-     "label": "Gaza · Clinic",
+     "label": "Israel · Talks",
      "articles": [
       {
-       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-       "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "published_at": "2026-11-28 10:34"
+       "title": "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
+       "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-11-28 18:48"
       },
       {
-       "title": "Gaza’s chess players survive a genocide and rebuild a community",
-       "url": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
+       "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+       "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-11-28 09:41"
+       "published_at": "2026-11-28 16:43"
       },
       {
-       "title": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
-       "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
+       "title": "Israel unity government talks stall: What happens now?",
+       "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-11-28 03:45"
+       "published_at": "2026-11-28 11:29"
+      }
+     ]
+    },
+    {
+     "label": "Iran · War",
+     "articles": [
+      {
+       "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+       "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-11-28 13:42"
+      },
+      {
+       "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+       "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-11-28 13:12"
+      },
+      {
+       "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+       "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-11-28 12:56"
       }
      ]
     },
@@ -427,21 +451,15 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-       "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-11-28 09:35"
-      },
-      {
-       "title": "How Israel is fast-tracking data centres in bid to become ‘AI superpower’",
-       "url": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-11-28 07:21"
+       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+       "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
+       "published_at": "2026-11-28 10:34"
       }
      ]
     }
    ],
-   "count": 5
+   "count": 7
   },
   {
    "key": "ukraine",
@@ -453,6 +471,24 @@
      "label": "Ukraine · Oblast",
      "articles": [
       {
+       "title": "'Over 30 killed' — Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
+       "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-11-28 18:29"
+      },
+      {
+       "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+       "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-11-28 18:06"
+      },
+      {
+       "title": "Hungary reportedly lifts entry ban on Ukraine's drone forces commander",
+       "url": "https://kyivindependent.com/hungary-reportedly-lifts-entry-ban-on-ukraines-drone-forces-commander/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-11-28 12:23"
+      },
+      {
        "title": "Ukraine commemorates victims of Holodomor famine",
        "url": "https://kyivindependent.com/ukraine-commemorates-victims-of-holodomor-famine/",
        "source": "Kyiv Independent",
@@ -463,58 +499,23 @@
        "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
        "source": "Kyiv Independent",
        "published_at": "2026-11-28 10:05"
+      }
+     ]
+    },
+    {
+     "label": "Attacks · Russian",
+     "articles": [
+      {
+       "title": "Zelensky restricts media coverage of critical infrastructure targeted by Russian attacks",
+       "url": "https://kyivindependent.com/zelensky-restricts-media-coverage-of-critical-infrastructure-targeted-by-russian-attacks/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-11-28 17:26"
       },
       {
        "title": "Russian attacks kill 10, injure 55 across Ukraine over past day as deadly strike hits Chernihiv Oblast businesses",
        "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/",
        "source": "Kyiv Independent",
        "published_at": "2026-11-28 09:01"
-      },
-      {
-       "title": "General Staff: Russia has lost 1,650,986 troops in Ukraine since Feb. 24, 2022",
-       "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-650-986-troops-in-ukraine-since-feb-24-2022/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-11-28 07:04"
-      },
-      {
-       "title": "Russian soldier who was 13 when Russia launched full-scale invasion killed in Ukraine, media reports",
-       "url": "https://kyivindependent.com/russian-soldier-who-was-13-when-full-scale-invasion-began-killed-in-ukraine-media-reports/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-11-28 00:23"
-      }
-     ]
-    },
-    {
-     "label": "Oblast · Russia",
-     "articles": [
-      {
-       "title": "Fire reported near oil refinery in Russia's Rostov Oblast amid Ukrainian drone attack",
-       "url": "https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-11-28 04:06"
-      },
-      {
-       "title": "Ukraine war latest: Ukraine hits missile fuel production facility in Russia's Tula Oblast, military says",
-       "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-missile-fuel-production-facility-in-russias-tula-oblast-military-says/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-11-27 18:36"
-      }
-     ]
-    },
-    {
-     "label": "Russian",
-     "articles": [
-      {
-       "title": "'Normal staffing issue' — IAEA chief dismisses criticism over appointment of sanctioned Russian as deputy",
-       "url": "https://kyivindependent.com/normal-staffing-issue-iaea-chief-deflects-criticism-over-appointment-of-sanctioned-russian-as-deputy/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-11-28 02:12"
-      },
-      {
-       "title": "Russian drone attack on Kremenchuk injures 4, including 3 children",
-       "url": "https://kyivindependent.com/russian-drone-attack-on-kremenchuk-injures-4-including-3-children/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-11-27 22:13"
       }
      ]
     },
@@ -522,22 +523,34 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "Rheinmetall may drop plans to build ammunition plant in Ukraine, CEO says",
-       "url": "https://kyivindependent.com/rheinmetall-may-drop-plans-to-build-ammunition-plant-in-ukraine-ceo-says/",
+       "title": "America keeps forgetting what the Holodomor taught us about Russia",
+       "url": "https://kyivindependent.com/america-keeps-forgetting-what-the-holodomor-taught-us-about-russia/",
        "source": "Kyiv Independent",
-       "published_at": "2026-11-27 19:24"
+       "published_at": "2026-11-28 17:04"
       },
       {
-       "title": "Germany votes through nearly 12 billion euros in Ukraine support for 2027",
-       "url": "https://kyivindependent.com/germany-votes-through-nearly-12-billion-euros-in-ukraine-support-for-2027/",
+       "title": "Austrian court again remands 2 Ukrainians linked to military intelligence on suspicion of espionage",
+       "url": "https://kyivindependent.com/austrian-court-again-remands-2-ukrainians-linked-to-military-intelligence-on-suspicion-of-espionage/",
        "source": "Kyiv Independent",
-       "published_at": "2026-11-27 19:06"
+       "published_at": "2026-11-28 16:58"
       },
       {
-       "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-       "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "published_at": "2026-11-27 18:42"
+       "title": "Leading Ukrainian media outlet accuses top Zelensky ally, security service of pressure",
+       "url": "https://kyivindependent.com/leading-ukrainian-media-outlet-accuses-top-zelensky-ally-security-service-of-pressure/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-11-28 16:19"
+      },
+      {
+       "title": "Russian drones strike Kyiv in daytime, killing 1, hit residential building in Kharkiv",
+       "url": "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-11-28 14:21"
+      },
+      {
+       "title": "Putin unveils new nuclear submarine",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-11-28 13:32"
       }
      ]
     }
