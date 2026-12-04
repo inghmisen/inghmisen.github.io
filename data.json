@@ -1,8 +1,8 @@
 {
  "date": "Friday 4 December 2026",
- "generated_at": "14:33 UTC",
- "error": "All feeds failed for Morocco: TelQuel (HTTPError: 403 Client Error: Forbidden for url: https://telquel.ma/feed/); Hespress (HTTPError: 403 Client Error: Forbidden for url: https://hespress.com/rss/)",
- "total_stories": 48,
+ "generated_at": "22:24 UTC",
+ "error": null,
+ "total_stories": 69,
  "fx": {
   "pair": "EUR/MAD",
   "rate": 10.985,
@@ -25,50 +25,39 @@
        "published_at": "2026-12-04 00:00"
       },
       {
-       "title": "unsloth/Qwen4-35B-A3B-GGUF · 1017 ♥",
+       "title": "unsloth/Qwen4-35B-A3B-GGUF · 1369 ♥",
        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
        "source": "HF new models",
        "published_at": "2026-12-03 04:11"
       },
       {
-       "title": "Qwen/Qwen4-35B-A3B · 3308 ♥",
+       "title": "Qwen/Qwen4-35B-A3B · 4130 ♥",
        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
        "source": "HF new models",
        "published_at": "2026-12-03 02:45"
-      }
-     ]
-    },
-    {
-     "label": "Making",
-     "articles": [
-      {
-       "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-       "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-       "source": "Verge AI",
-       "published_at": "2026-12-04 12:00"
       },
       {
-       "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-       "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-       "source": "Verge AI",
-       "published_at": "2026-12-03 18:00"
+       "title": "alesha-pro/Looped-Qwen3.8-Flash-Next · 303 ♥",
+       "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+       "source": "HF new models",
+       "published_at": "2026-12-01 15:39"
       }
      ]
     },
     {
-     "label": "Agent",
+     "label": "Model",
      "articles": [
       {
-       "title": "Honeypots that hack the hacking agent back",
-       "url": "https://github.com/NebuSec/ArtexPot",
+       "title": "Ash: a leading Physical AI model built for the edge",
+       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+       "source": "HuggingFace",
+       "published_at": "2026-12-04 15:30"
+      },
+      {
+       "title": "An OS with no threads: The Actor Model",
+       "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
        "source": "Hacker News",
-       "published_at": "2026-12-03 21:20"
-      },
-      {
-       "title": "My AI shopping agent failed me on Black Friday",
-       "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-       "source": "Verge AI",
-       "published_at": "2026-12-03 17:42"
+       "published_at": "2026-12-04 09:34"
       }
      ]
     },
@@ -76,16 +65,40 @@
      "label": "More headlines",
      "articles": [
       {
+       "title": "Claude still falls for old jailbreak exploits",
+       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+       "source": "Hacker News",
+       "published_at": "2026-12-04 18:03"
+      },
+      {
+       "title": "The spectrum between coding and vibe coding",
+       "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+       "source": "Hacker News",
+       "published_at": "2026-12-04 16:33"
+      },
+      {
+       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+       "url": "https://an.dywa.ng/ecc.html",
+       "source": "Hacker News",
+       "published_at": "2026-12-04 16:00"
+      },
+      {
        "title": "DoorDash systems were hacked using ‘automated AI tools’",
        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
        "source": "Verge AI",
        "published_at": "2026-12-04 13:57"
       },
       {
-       "title": "An OS with no threads: The Actor Model",
-       "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
        "source": "Hacker News",
-       "published_at": "2026-12-04 09:34"
+       "published_at": "2026-12-04 13:35"
+      },
+      {
+       "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+       "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+       "source": "Verge AI",
+       "published_at": "2026-12-04 12:00"
       },
       {
        "title": "Intellectual Debt After Generative AI",
@@ -94,22 +107,10 @@
        "published_at": "2026-12-04 07:24"
       },
       {
-       "title": "I quit big tech to build with AI",
-       "url": "https://drawsolve.com/blog/building-with-ai",
-       "source": "Hacker News",
-       "published_at": "2026-12-04 00:55"
-      },
-      {
        "title": "Rumors of the encryption AI apocalypse keep coming",
        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
        "source": "Verge AI",
        "published_at": "2026-12-03 22:59"
-      },
-      {
-       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-       "source": "Hacker News",
-       "published_at": "2026-12-03 20:30"
       },
       {
        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
@@ -118,28 +119,22 @@
        "published_at": "2026-12-03 20:22"
       },
       {
-       "title": "baidu/Unlimited-SVG · 1717 ♥",
+       "title": "poseljacob/Inkling-2-Mini-tweet-v5 · 373 ♥",
+       "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+       "source": "HF new models",
+       "published_at": "2026-11-30 18:02"
+      },
+      {
+       "title": "baidu/Unlimited-SVG · 1796 ♥",
        "url": "https://huggingface.co/baidu/Unlimited-SVG",
        "source": "HF new models",
        "published_at": "2026-11-25 03:40"
       },
       {
-       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF · 1195 ♥",
+       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF · 1238 ♥",
        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
        "source": "HF new models",
        "published_at": "2026-11-24 16:32"
-      },
-      {
-       "title": "kandinskylab/Kandinsky-ImageSR-2.0 · 683 ♥",
-       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-       "source": "HF new models",
-       "published_at": "2026-11-24 08:51"
-      },
-      {
-       "title": "Amazon-FMR/Ergo · 2142 ♥",
-       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-       "source": "HF new models",
-       "published_at": "2026-11-23 19:59"
       }
      ]
     }
@@ -153,19 +148,36 @@
    "note": null,
    "clusters": [
     {
-     "label": "Moet",
+     "label": "Naar",
      "articles": [
       {
-       "title": "Recht op studietoeslag? Dat moet je zelf ontdekken",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdlJKTkU0SDdOaHFxN1dXamlMRG1wTFBzSndNNVhkOGZrMHdiSXh6NVdDTENDY3FHWmVMbTZFcFZIRWl2Rk9XaVdXcXJkeS1idDFJUktWMXVqTF9GMTlRWTAwNkd6a0dEVFlRTXFvQkkxaE9aVE9obEZ6c3lGQzFKUDVKS1NvazYwbGc?oc=5",
+       "title": "‘In Portugal komen mensen naar je toe om een compliment te geven, hier niet’",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTU9rZHVGTmFzNWZpbGdZY0Z0R3lVUDFhVGpCcHljeWZqNUpMaUJkeW1hemhKTDYyWkthUUlpVkhVVUpWc0tzNTJPY1hjNUxRR0pDSzBPb3dVZmx3b0gyUWNhWkotQjR5QXRjLVVLSTlnYzd6RDdGdF85UzdWaUw4X3ZmRjNFTzh2X0ZEdVhGWlRYanlXekxnM2FHX3dtcHpIdFotcW1fU1RpZVJDZ2ZsU1Jn?oc=5",
        "source": "UToday",
-       "published_at": "2026-12-04 11:14"
+       "published_at": "2026-12-02 09:27"
       },
       {
-       "title": "Opleiding die stopt moet alsnog studenten toelaten. Onwenselijk, vindt inspectie",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajVHajk2TS1MdUROdGNyU25xQzBlVFJvTW9mNFhqNkgxaWRfUGZ2emkwQ2tFUklzUDUwMXFfLS1tblVneGpGeGtmWE1mQ21DcmpaYmdOLWl4VW5najFydWE3MTFTTWVFRGFrNTZteEE2U2JPMkM0LVBaYjFmanltdHRTVjVRU3ZoczhFUkZJOGx0YjlxYVk3cEwxRUhKTURpUXJzclA2dkZNVTMwOC1LTA?oc=5",
+       "title": "UT’ers kunnen overstap maken naar Linux",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ycXJNb0xiZ0V2UW9OeGw2eVpWUW9kSXZRUV92azBOVzFNTkRkYTVrQktRLUlVOGNBcjBQTHVjSmlWbnh5OEtya0JTcEhnYkk2d1kzYjI3ZldMb21PMmFUQ2RUYUxnbkFOaEFMUEM2R2dyVDNxUGhvT040OA?oc=5",
        "source": "UToday",
-       "published_at": "2026-12-03 14:33"
+       "published_at": "2026-11-17 08:00"
+      }
+     ]
+    },
+    {
+     "label": "Student",
+     "articles": [
+      {
+       "title": "UT-student vrijgesproken: doorsturen toetsuitwerking geen fraude",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONmZCc09XZWZyRE5HNGcxc1d4MTZxWHdqZWIzX1QxRnljQ2F2ZnJ0TEljZEdhbGJCRzl5MjFUZEZNMWZnSE15WmoxWm4tY3c2R0hFc0xVd094d01EMjdzd3F1QUJ5OTZOaVJBYS00SUxJeURpcTZGMG9hUG5QakxQZm1EMXNJbkFPUGdrNnJiYzl2a1BXN3NHdk42SkY?oc=5",
+       "source": "UToday",
+       "published_at": "2026-11-18 08:00"
+      },
+      {
+       "title": "UT en Navitas starten schakeljaar voor Beethoven-student",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWtySzlYVXBBQUhHeEd2NUdMbzBHSVl0YmJFaEpHTkM3V0lEUHlXdEoyeWJnbFJ4RGowTWRyRmR3OFNhVDZRd2J4dEVjNUh5VVFfOUxfYk1jRlBjU25jY19LcU5aR3FMdzBaYzQ0Q3dsTy1ITlRoQ3d4YkJyTm9XMHl4RFRDVWJzODdpTmFMQjZZSXM?oc=5",
+       "source": "UToday",
+       "published_at": "2026-10-22 07:00"
       }
      ]
     },
@@ -173,52 +185,40 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "Ophef in Vlaanderen om ontgroening: is er een koe aangerand?",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkV6cWVaemh3OWVSOVRVejFCd1ZUazVsRmRkLU5VR0dieDM0SDlKZ1ExaWM2UkE5cXM1YlFJVzFDWi03MzEzbjFUV29FZC0zZ0pRQ1N5T18xUndLQ3FzYXc2cFJRVE92a013MHJDLXJqSDF3YUloUTMwdmlWN01veTVncVdpSUdiUE9jYTM3S1ZqXzZzQXc?oc=5",
-       "source": "UToday",
-       "published_at": "2026-12-04 13:49"
-      },
-      {
        "title": "UT slaagt voor Instellingstoets Kwaliteitszorg",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQmdyNnhBYXYtY19iaGtRV1BhQjZLVVlhMGljdFFvVXdxUUIzbzhtdVA4ZFJoTFlhUTk5dm04SFJHMF9TZVVVZHhKcGttRnlualJfT1VZM3ZvbmwxYVFNQlVZdFJHLWF1QTFEZzFlMG9ZV2JjMXY4OG14RmFtal9mbmJOTXlQZw?oc=5",
        "source": "UToday",
        "published_at": "2026-12-04 10:35"
       },
       {
-       "title": "EU verdrievoudigt budget om topwetenschappers naar Europa te lokken",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWtKSG41akpRVDFEd084djB6ZnVrR1pfUHpySkluM0RrQWdvbEVVa3pLMjBNLW5HOWpBam5mNXRBTmVTZkZBSFdXdkhFZGhHZnRvd1FsZFhyRVREZmN0X3FCNHBOSVhCZVJEQm9MMS1jVVRLNnVBeW0zbXV6SktfZVpPZS1YYVNhQUhGQTNaclEwNXluS3NRQnNUUjdiYzBvc3c?oc=5",
+       "title": "Anne Olde Loohuis nu definitief directeur Strategie & Beleid",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNajJVYmx4a2p3d0dPeHhVakhETGF3eTJhek9BSjdENWdOLXdoV183bVZXekpYdmgtamRnZjBTSzFlRXFfU3p3ZVgwN0JZaklHNlRBajZ3S1BfWWFXRVZDU0tuMTBZMmw2aUU2dVZ1TE9LOWdGMnk4MGhxSzlYb3pJS3poMjN5dlBaUHV1WEx6aFJCVmVuRFE?oc=5",
        "source": "UToday",
-       "published_at": "2026-12-04 09:43"
+       "published_at": "2026-11-18 08:00"
       },
       {
-       "title": "Van F-35 tot 9MM",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TT196STJjaWpHZ2RWRTZDSHZ1Z2g3andOMWJ6X0ViRS1xblVRVkRndzFQMFpEcDdfbENadGlnXzZtQWdxSTFUQ0ZwYzJCLW1TcXd6VEMwZ0dEUHg5QWpENnE2MENDZThudWMyQVd0NGhTQQ?oc=5",
+       "title": "In het nieuwe Joint Robotics Lab komt experiment en expertise samen",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1ZSZTdaWnVsT2JtZEJRMUtkUko2YVZTaUFaaVhfMEhrRDZqOXExdEJpQ0JRQkotWEF1SktmaWp1WmVsWEs0eFhLUk51NHhLYW41Sm55a0RxZy1EYlZyY0taTTFFMVRhcmNYX2xPNDQwb1hLeWpya2NvYkdqeFN1YW4zdk5qSWwzTXpsSVdRRUNocXlPUE9SY0tEZXBuZ0lVQUE?oc=5",
        "source": "UToday",
-       "published_at": "2026-12-03 08:57"
+       "published_at": "2026-11-05 08:00"
       },
       {
-       "title": "Nederlanders doen steeds vaker aan bijscholing, ‘maar niet genoeg’",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1hPVkhsc1JBaVpTWXFGSk5wQmhVaHJXelAwRjJNM1FyVEgwbjhRSGhoUkY4bmFGYkZLMnFYcDNOaTNRSXFXNURtSWV1VlREZGF0SW9HZEZvY3Zwa3FtMXY5VUg5NWZ0R28wVk4wWXQyZS1QVGdNMGU5dW5JajZybEU2QTU2OXNmREtzQ2tuLTVRa1ZEOFo4N0dfdFY?oc=5",
+       "title": "Postume promotie voor Sakshi Kannan: ‘Laten zien wat voor sterke vrouw ze was’",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYjVxTVBBRmlTYlQ3NjlwNkFwOEROd0c3MGQ5QnAtZFkta0cxa1VfQnV6RXRmajc2Tngzb3REcEpDVHhmck9NLXBlNnRHYlRRUGJpbHZTNENtYlMxa2NfX3l0cEdCMEg3QWdRb2xNeFBwbmhIUkJmU2pGeXJuRWZoV1ZDQ2VVUzg3SGgwLVZaeEFoVm5MX0ZxUDMzSkUyMjU4dmJPWHlYNGJRUDNWM3VNUkFfRQ?oc=5",
        "source": "UToday",
-       "published_at": "2026-12-03 08:39"
+       "published_at": "2026-10-07 07:00"
       },
       {
-       "title": "Operatie voor gewonde kat Yoshi, studenten starten inzameling",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzRFZTZDS3ZtWVotaVVoR1VXOVBNbjZkaFphQlJvcEVDUDF0dGZlbnUwQzFpaDV0Z0NnWllvY0R6WFlxMDdHU0xYNGw5cWhCSm96cE1pc1l3Z3k4VXlMUHVOQ1dLRVhOQi1XRnBvSUt2SHJBOW92dk1LTXlIVjlhLWxmWVg0MHQzSGRhSUVCRFhQcDJLbXRrbXFabkR3cUU1NFNGTWpHMEhBUQ?oc=5",
+       "title": "UT’er kraakt twintig jaar oud wiskundeprobleem",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbVg5WVlNWkxoeWcyZS1xSjdjam9ab0RGR1hWMXpkTnhBNHR0SUQyaXZVN2Jza016N1JvQmtzdTBjMmhlSE13Y01UaUJtOEdRbUtlNWhVTGc1UTJPRy1NTk5YNHBncEFkVjhMRzNtLVkyNVowMnlJUFF1UUhETEhqUTRTQ18?oc=5",
        "source": "UToday",
-       "published_at": "2026-12-03 08:19"
+       "published_at": "2026-08-25 07:00"
       },
       {
-       "title": "Openbaar Ministerie eist taakstraf tegen Groningse student voor verspreiden ‘bangalijst’",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOazMtWDZpOUNvSGU3ZTNYOTBEdmVTWFpOLUtFUDRYMzdPWGVrNngzYjNtRVRUeUxIeGl1aldCbXhYX1UzNUNON0ZEbmhYSlp6LXlta2tiMEhpWDlQMmV2UDdMdUVqcS1vWWFva2VDNVFXNmNzYWE2bXA5elBuVDRNV2Mwb2Z1RnkzcWxsZUhRRmdBT3UyeTZDaU5zZktvWmx2NVR1a0lqVy1fcUJNMWxzLUhSUXlORHZqeDdV?oc=5",
+       "title": "Rouwprofessor Lonneke Lenferink: ‘Ik voelde me nooit heel erg thuis op de universiteit’",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaW9yV1BjbmFhVDVrY21qQ3BsOVlDejlnWHQxYWFyYnBCcDctcVUxWmZaeFh1RXlwWlJKYVhwSFJZeU9Sa2hCU0J1WUlQcktHRDNrb1Y2Q25Yc1VPMDFxTnE4c1pHQjZuX2kza1UwTGsteDg4ZDhEX3FpX3dJaXgyNkwxWG56YS15RlEwSjhJamRnRzM5NTczWF9RRnRvd3F5UDM4YXU0NUpqZU0zUGU1aE03YW1vRHlNbFlOS2hJcw?oc=5",
        "source": "UToday",
-       "published_at": "2026-12-02 10:53"
-      },
-      {
-       "title": "Plagiaat gepleegd? Die informatie ligt mogelijk op straat door een hack",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSWp1akVKUl85TVhRRzFpUG9IeXJqaGdndGVRMkFmZG1PVndvR3hzU0NiSDJ1dmNaMzdCVTZubnJDdHRLd2JvczJ1ZzZRd0MyV1RQU0oyRVdSNk9xekZHUW9LLVQwVGJSMmptZmlreEsySk9DNG1qMXFxOHlOUWlHQzNBY2lmalBfMjZIUGhmTEVCZkJVYndQVElzSE1qa2FkeDBldmJn?oc=5",
-       "source": "UToday",
-       "published_at": "2026-12-01 15:03"
+       "published_at": "2026-07-08 07:00"
       }
      ]
     }
@@ -229,9 +229,133 @@
    "key": "morocco",
    "title": "Morocco",
    "icon": "🇲🇦",
-   "note": "Feeds unreachable right now.",
-   "clusters": [],
-   "count": 0
+   "note": null,
+   "clusters": [
+    {
+     "label": "المغربي · الزليج",
+     "articles": [
+      {
+       "title": "الزليج المغربي والتهريج الجزائري .. من العداء السياسي إلى الهوس المرضي",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%b2%d9%84%d9%8a%d8%af%d8%ac-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a-1850568.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 20:36"
+      },
+      {
+       "title": "\"الثقافة\" تتحرك لحماية الزليج المغربي",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d8%a9-%d8%aa%d8%aa%d8%ad%d8%b1%d9%83-%d9%84%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%b2%d9%84%d9%8a%d8%ac-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-1850712.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 20:06"
+      }
+     ]
+    },
+    {
+     "label": "Casablanca",
+     "articles": [
+      {
+       "title": "Short-term rentals in Casablanca: The rush for concierge services",
+       "url": "https://telquel.ma/2026/12/04/short-term-rentals-in-casablanca-the-rush-for-concierge-services_2021106",
+       "source": "TelQuel",
+       "published_at": "2026-12-04 16:26"
+      },
+      {
+       "title": "Following the Managem incident, the Casablanca Stock Exchange is submitting the MASI rules to the market",
+       "url": "https://telquel.ma/2026/12/04/following-the-managem-incident-the-casablanca-stock-exchange-is-submitting-the-masi-rules-to-the-market_2021145",
+       "source": "TelQuel",
+       "published_at": "2026-12-04 16:22"
+      }
+     ]
+    },
+    {
+     "label": "More headlines",
+     "articles": [
+      {
+       "title": "زابيري أفضل لاعب في نونبر بـ\"الليغا\"",
+       "url": "https://www.hespress.com/%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1%d9%8a-%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%b9%d8%a8-%d9%81%d9%8a-%d9%86%d9%88%d9%86%d8%a8%d8%b1-%d8%a8%d9%80%d8%a7%d9%84%d9%84%d9%8a%d8%ba%d8%a7-1850729.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 22:07"
+      },
+      {
+       "title": "قيود \"صنع في أوروبا\" تهدد تنافسية صناعة السيارات والبطاريات بالمغرب",
+       "url": "https://www.hespress.com/%d9%82%d9%8a%d9%88%d8%af-%d8%b5%d9%86%d8%b9-%d9%81%d9%8a-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d8%aa%d9%87%d8%af%d8%af-%d8%aa%d9%86%d8%a7%d9%81%d8%b3%d9%8a%d8%a9-%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-1850628.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 22:00"
+      },
+      {
+       "title": "بنعلي ينتقد \"ازدواجية\" خطاب \"العدالة والتنمية\" حول التطبيع مع إسرائيل",
+       "url": "https://www.hespress.com/%d8%a8%d9%86%d8%b9%d9%84%d9%8a-%d9%8a%d9%86%d8%aa%d9%82%d8%af-%d8%a7%d8%b2%d8%af%d9%88%d8%a7%d8%ac%d9%8a%d8%a9-%d8%ae%d8%b7%d8%a7%d8%a8-%d8%a7%d9%84%d8%b9%d8%af%d8%a7%d9%84%d8%a9-%d9%88%d8%a7-1850744.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 21:20"
+      },
+      {
+       "title": "مصرع 23 مهاجرا قبالة سواحل تونس",
+       "url": "https://www.hespress.com/%d9%85%d8%b5%d8%b1%d8%b9-23-%d9%85%d9%87%d8%a7%d8%ac%d8%b1%d8%a7-%d9%82%d8%a8%d8%a7%d9%84%d8%a9-%d8%b3%d9%88%d8%a7%d8%ad%d9%84-%d8%aa%d9%88%d9%86%d8%b3-1850806.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 21:18"
+      },
+      {
+       "title": "\"كاف\": حكيمي يكتسح \"الكرة الذهبية\"",
+       "url": "https://www.hespress.com/%d9%83%d8%a7%d9%81-%d9%8a%d9%83%d8%b4%d9%81-%d8%a7%d8%b3%d8%aa%d8%ad%d9%82%d8%a7%d9%82-%d8%ad%d9%83%d9%8a%d9%85%d9%8a-%d9%84%d9%84%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d8%b0%d9%87%d8%a8%d9%8a%d8%a9-1850766.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 21:02"
+      },
+      {
+       "title": "المستقبل بعد شنجن",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d8%a8%d8%b9%d8%af-%d8%b4%d9%86%d8%ac%d9%86-1849601.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 20:25"
+      },
+      {
+       "title": "حفظ اللغة بحفظ الذكر",
+       "url": "https://www.hespress.com/%d8%ad%d9%81%d8%b8-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a8%d8%ad%d9%81%d8%b8-%d8%a7%d9%84%d8%b0%d9%83%d8%b1-1849581.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 20:24"
+      },
+      {
+       "title": "الجيناني: مواجهة \"دي أغوستو\" صعبة",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%ac%d9%8a%d9%86%d8%a7%d9%86%d9%8a-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%af%d9%8a-%d8%a3%d8%ba%d9%88%d8%b3%d8%aa%d9%88-%d8%b5%d8%b9%d8%a8%d8%a9-1850725.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 20:19"
+      },
+      {
+       "title": "بنك المغرب يشدد معايير اليقظة البنكية وضوابط تعقب الأموال المشبوهة",
+       "url": "https://www.hespress.com/%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b4%d8%af%d8%af-%d9%85%d8%b9%d8%a7%d9%8a%d9%8a%d8%b1-%d8%a7%d9%84%d9%8a%d9%82%d8%b8%d8%a9-%d8%a7%d9%84%d8%a8%d9%86%d9%83%d9%8a%d8%a9-1850657.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 20:00"
+      },
+      {
+       "title": "ترامب: جون بولتون \"شخص دنيء جدا\"",
+       "url": "https://www.hespress.com/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%ac%d9%88%d9%86-%d8%a8%d9%88%d9%84%d8%aa%d9%88%d9%86-%d8%b4%d8%ae%d8%b5-%d8%af%d9%86%d9%8a%d8%a1-%d8%ac%d8%af%d8%a7-1850707.html",
+       "source": "Hespress",
+       "published_at": "2026-12-04 19:51"
+      },
+      {
+       "title": "Viande rouges : les éleveurs tablent sur une baisse des prix début 2027",
+       "url": "https://telquel.ma/instant-t/2026/12/04/viande-rouges-les-eleveurs-tablent-sur-une-baisse-des-prix-debut-2027_2021567/",
+       "source": "TelQuel",
+       "published_at": "2026-12-04 17:56"
+      },
+      {
+       "title": "Le Sénégal conteste le déroulement et les résultats des CAF Awards 2026",
+       "url": "https://telquel.ma/instant-t/2026/12/04/le-senegal-conteste-le-deroulement-et-les-resultats-des-caf-awards-2026_2021568/",
+       "source": "TelQuel",
+       "published_at": "2026-12-04 17:00"
+      },
+      {
+       "title": "Ten years later, what remains of the “green momentum” from COP22?",
+       "url": "https://telquel.ma/2026/12/04/ten-years-later-what-remains-of-the-green-momentum-from-cop22_2020557",
+       "source": "TelQuel",
+       "published_at": "2026-12-04 16:32"
+      },
+      {
+       "title": "Pour Abderrahim Chahid, le secteur public ne peut plus absorber le gros des chercheurs d'emploi",
+       "url": "https://telquel.ma/instant-t/2026/12/04/pour-abderrahim-chahid-le-secteur-public-ne-peut-plus-absorber-le-grosndes-chercheurs-demploi_2021559/",
+       "source": "TelQuel",
+       "published_at": "2026-12-04 16:30"
+      }
+     ]
+    }
+   ],
+   "count": 18
   },
   {
    "key": "netherlands",
@@ -240,24 +364,30 @@
    "note": null,
    "clusters": [
     {
-     "label": "Hoger",
+     "label": "",
      "articles": [
       {
-       "title": "Wereldwijde economische groei valt hoger uit dankzij forse AI-investeringen",
-       "url": "https://www.nu.nl/economie/6418767/wereldwijde-economische-groei-valt-hoger-uit-dankzij-forse-ai-investeringen.html",
-       "source": "NU.nl",
-       "published_at": "2026-12-04 11:39"
+       "title": "Woede en onbegrip na nieuwe rechterlijke ingreep in asieldwangsommen: ’Strengere asielwetgeving wordt steeds door rechter onderuitgehaald’",
+       "url": "https://www.telegraaf.nl/binnenland/woede-en-onbegrip-na-nieuwe-rechterlijke-ingreep-in-asieldwangsommen-strengere-asielwetgeving-wordt-steeds-door-rechter-onderuitgehaald/165559840.html",
+       "source": "de Telegraaf",
+       "published_at": "2026-12-04 17:25"
       },
       {
-       "title": "Oud-premier van België Guy Verhofstadt (73) vecht ook in hoger beroep verkeersboete aan: ’Parket laat zich meeslepen door publieke verontwaardiging’",
-       "url": "https://www.telegraaf.nl/buitenland/oud-premier-van-belgie-guy-verhofstadt-73-vecht-ook-in-hoger-beroep-verkeersboete-aan-parket-laat-zich-meeslepen-door-publieke-verontwaardiging/165540653.html",
+       "title": "Premier Rob Jetten over veiligheidsissues tijdens staatsbezoek Koningshuis: ‘Rekening houden met incidenten’",
+       "url": "https://www.telegraaf.nl/video/premier-rob-jetten-over-veiligheidsissues-tijdens-staatsbezoek-koningshuis-rekening-houden-met-incidenten/165572074.html",
        "source": "de Telegraaf",
-       "published_at": "2026-12-04 10:32"
+       "published_at": "2026-12-04 17:00"
+      },
+      {
+       "title": "Grootmachten bereiden oorlog in de ruimte voor: 'Zien het aan satellieten'",
+       "url": "https://www.nu.nl/buitenland/6418795/grootmachten-bereiden-oorlog-in-de-ruimte-voor-zien-het-aan-satellieten.html",
+       "source": "NU.nl",
+       "published_at": "2026-12-04 16:58"
       }
      ]
     }
    ],
-   "count": 2
+   "count": 3
   },
   {
    "key": "mideast",
@@ -269,45 +399,52 @@
      "label": "Gaza",
      "articles": [
       {
-       "title": "US-backed peacekeeping force to enter Gaza: What are the risks?",
-       "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
+       "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-04 14:06"
+       "published_at": "2026-12-04 21:30"
       },
       {
-       "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-       "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+       "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-04 09:09"
-      },
-      {
-       "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-       "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "published_at": "2026-12-03 14:52"
-      }
-     ]
-    },
-    {
-     "label": "Attack",
-     "articles": [
-      {
-       "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
-       "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-04 12:38"
-      },
-      {
-       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-       "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "published_at": "2026-12-03 19:10"
+       "published_at": "2026-12-04 18:12"
       }
      ]
     },
     {
      "label": "More headlines",
      "articles": [
+      {
+       "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+       "url": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-04 21:04"
+      },
+      {
+       "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+       "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-04 20:21"
+      },
+      {
+       "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+       "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-04 20:05"
+      },
+      {
+       "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+       "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-04 19:28"
+      },
+      {
+       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+       "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
+       "published_at": "2026-12-03 19:10"
+      },
       {
        "title": "Race to form new Israeli governing coalition hit by ultimatum",
        "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
@@ -317,7 +454,7 @@
      ]
     }
    ],
-   "count": 6
+   "count": 8
   },
   {
    "key": "ukraine",
@@ -329,80 +466,74 @@
      "label": "Ukraine",
      "articles": [
       {
-       "title": "'They don't have a plan' — US senator delivers blunt verdict on Trump's Ukraine envoys",
-       "url": "https://kyivindependent.com/they-dont-have-a-plan-us-senator-delivers-blunt-verdict-on-trumps-ukraine-envoys/",
+       "title": "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says",
+       "url": "https://kyivindependent.com/ukraine-war-latest-operation-whale-eliminates-16-000-russian-troops-ukraine-says/",
        "source": "Kyiv Independent",
-       "published_at": "2026-12-04 13:59"
+       "published_at": "2026-12-04 19:36"
       },
       {
-       "title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
-       "url": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
+       "title": "Explainer: What Ukraine's new investment fund law could mean for investors and businesses",
+       "url": "https://kyivindependent.com/explainer-what-ukraines-new-investment-fund-law-could-mean-for-investors-and-businesses/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-04 19:20"
+      },
+      {
+       "title": "Ukraine's book stores report falling sales as economic uncertainty weighs on readers",
+       "url": "https://kyivindependent.com/ukraines-book-stores-report-falling-sales-as-economic-uncertainty-weighs-on-readers/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-04 18:43"
+      },
+      {
+       "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+       "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-04 13:32"
+       "published_at": "2026-12-04 18:00"
       },
       {
-       "title": "Zelensky appoints new commander of Ukraine's Marine Corps",
-       "url": "https://kyivindependent.com/zelensky-appoints-new-commander-of-ukraines-marine-corps/",
+       "title": "Ukraine offers fivefold reward points to military units for downing jet drones",
+       "url": "https://kyivindependent.com/ukraine-offers-fivefold-reward-points-to-military-units-for-downing-jet-drones/",
        "source": "Kyiv Independent",
-       "published_at": "2026-12-04 13:13"
-      },
-      {
-       "title": "At least 11 killed, 77 injured in Russian attacks across Ukraine over past day, as Moscow ramps up strikes on Ukrainian energy infrastructure",
-       "url": "https://kyivindependent.com/at-least-11-killed-77-injured-in-russian-attacks-across-ukraine-over-past-day-as-moscow-ramps-up-strikes-on-ukrainian-energy-infrastructure/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-04 12:55"
-      },
-      {
-       "title": "EU announces 1.8 billion euros to shield Ukraine's skies with SAMP/T missiles",
-       "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-04 10:58"
+       "published_at": "2026-12-04 17:16"
       }
      ]
     },
     {
-     "label": "Russian · Nuclear",
+     "label": "Russian · Injuring",
      "articles": [
       {
-       "title": "What we know about deadly accident at Russian nuclear centre",
-       "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "published_at": "2026-12-04 14:19"
+       "title": "'Children may be trapped beneath the rubble' — Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 12",
+       "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-04 19:37"
       },
       {
-       "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+       "title": "Russian drone hits central Kyiv, injuring 4",
+       "url": "https://kyivindependent.com/russian-drone-hits-central-kyiv-casualties-reported/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-04 18:44"
+      },
+      {
+       "title": "Five killed in explosion at Russian nuclear centre, officials say",
        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
        "source": "BBC World",
-       "published_at": "2026-12-04 13:27"
-      },
-      {
-       "title": "EU slaps back against Russian propaganda plot to exclude bloc from peace talks",
-       "url": "https://kyivindependent.com/eu-slaps-back-against-russian-propaganda-plot-to-exclude-bloc-from-peace-talks/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-04 13:10"
-      },
-      {
-       "title": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
-       "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-04 08:58"
+       "published_at": "2026-12-04 18:19"
       }
      ]
     },
     {
-     "label": "Ambassadors · Call",
+     "label": "Russia",
      "articles": [
       {
-       "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
+       "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+       "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-04 13:40"
+       "published_at": "2026-12-04 18:47"
       },
       {
-       "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
-       "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-04 10:24"
+       "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+       "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
+       "published_at": "2026-12-04 18:34"
       }
      ]
     },
@@ -410,10 +541,16 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "Kyiv's Libya strike gives Italy's Ukraine skeptics a new weapon",
-       "url": "https://kyivindependent.com/ukraines-libya-strike-tests-melonis-support-for-kyiv-ahead-of-elections/",
+       "title": "Zelensky announces New Year pay raise for soldiers — if government can secure over $2 billion",
+       "url": "https://kyivindependent.com/zelensky-announces-new-year-pay-raise-for-soldiers-if-government-can-secure-over-2-billion/",
        "source": "Kyiv Independent",
-       "published_at": "2026-12-04 08:55"
+       "published_at": "2026-12-04 21:22"
+      },
+      {
+       "title": "Electronic warfare in Ukraine, explained",
+       "url": "https://kyivindependent.com/electronic-warfare-in-ukraine-explained/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-04 16:58"
       }
      ]
     }
