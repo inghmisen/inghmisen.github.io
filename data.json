@@ -1,12 +1,12 @@
 {
  "date": "Friday 18 December 2026",
- "generated_at": "00:25 UTC",
- "error": null,
- "total_stories": 70,
+ "generated_at": "05:47 UTC",
+ "error": "All feeds failed for Morocco: TelQuel (HTTPError: 403 Client Error: Forbidden for url: https://telquel.ma/feed/); Hespress (HTTPError: 403 Client Error: Forbidden for url: https://hespress.com/rss/)",
+ "total_stories": 54,
  "fx": {
   "pair": "EUR/MAD",
   "rate": 11.043,
-  "change_pct": 0.24
+  "change_pct": 0.0
  },
  "lanes": [
   {
@@ -25,16 +25,33 @@
        "published_at": "2026-12-17 18:33"
       },
       {
-       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 · 3590 ♥",
+       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 · 3655 ♥",
        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
        "source": "HF new models",
        "published_at": "2026-12-12 15:40"
       },
       {
-       "title": "ACE-Music/ACE-Music-V1-Flash · 1084 ♥",
+       "title": "ACE-Music/ACE-Music-V1-Flash · 1102 ♥",
        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
        "source": "HF new models",
        "published_at": "2026-12-11 04:24"
+      }
+     ]
+    },
+    {
+     "label": "Meta",
+     "articles": [
+      {
+       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+       "source": "Verge AI",
+       "published_at": "2026-12-18 02:01"
+      },
+      {
+       "title": "You can talk to Muse on Meta’s AI smart glasses now",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+       "source": "Verge AI",
+       "published_at": "2026-12-16 18:30"
       }
      ]
     },
@@ -56,33 +73,16 @@
      ]
     },
     {
-     "label": "Models",
-     "articles": [
-      {
-       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-       "source": "HuggingFace",
-       "published_at": "2026-12-17 17:52"
-      },
-      {
-       "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-       "url": "https://news.ycombinator.com/item?id=50933107",
-       "source": "Hacker News",
-       "published_at": "2026-12-17 09:18"
-      }
-     ]
-    },
-    {
      "label": "Qwen",
      "articles": [
       {
-       "title": "ukisai/Swift-Qwen4-35B-A3B · 686 ♥",
+       "title": "ukisai/Swift-Qwen4-35B-A3B · 699 ♥",
        "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
        "source": "HF new models",
        "published_at": "2026-12-07 18:55"
       },
       {
-       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF · 2456 ♥",
+       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF · 2473 ♥",
        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
        "source": "HF new models",
        "published_at": "2026-12-05 18:27"
@@ -93,16 +93,22 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-       "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
        "source": "HuggingFace",
-       "published_at": "2026-12-17 22:51"
+       "published_at": "2026-12-18 05:00"
       },
       {
        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
        "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
        "source": "Verge AI",
        "published_at": "2026-12-17 18:53"
+      },
+      {
+       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+       "source": "HuggingFace",
+       "published_at": "2026-12-17 17:52"
       },
       {
        "title": "Claude Conjectures",
@@ -129,19 +135,13 @@
        "published_at": "2026-12-17 00:00"
       },
       {
-       "title": "You can talk to Muse on Meta’s AI smart glasses now",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-       "source": "Verge AI",
-       "published_at": "2026-12-16 18:30"
-      },
-      {
-       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview · 764 ♥",
+       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview · 966 ♥",
        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
        "source": "HF new models",
        "published_at": "2026-12-16 13:29"
       },
       {
-       "title": "ideogram-ai/Ideogram-4.6-dev-Comfy · 1243 ♥",
+       "title": "ideogram-ai/Ideogram-4.6-dev-Comfy · 1265 ♥",
        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
        "source": "HF new models",
        "published_at": "2026-12-07 17:02"
@@ -171,6 +171,12 @@
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDNySExUYjJ1Z0xqZnZySG5EcTRGRGlpLTZwUWoyNEFuYUFKUkg4c3BPQXlQS3pqU2pXVFkxdW5tUmlYMklWUVdhaFdxbzlXWXRzNmUtdG5EMGRzZ3VYNi14OUlkdklES29lR2NxQnVLeGJIQ0x1Y1VQbmIyMWw5a0pJYlVjRUZhRXVwWFk5U3NzX3Vhcmw0ZjY0VlptNDhISDhR?oc=5",
        "source": "UToday",
        "published_at": "2026-12-11 15:03"
+      },
+      {
+       "title": "UT’ers kunnen overstap maken naar Linux",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ycXJNb0xiZ0V2UW9OeGw2eVpWUW9kSXZRUV92azBOVzFNTkRkYTVrQktRLUlVOGNBcjBQTHVjSmlWbnh5OEtya0JTcEhnYkk2d1kzYjI3ZldMb21PMmFUQ2RUYUxnbkFOaEFMUEM2R2dyVDNxUGhvT040OA?oc=5",
+       "source": "UToday",
+       "published_at": "2026-11-17 08:00"
       }
      ]
     },
@@ -218,12 +224,6 @@
        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmFDTlNWNXR4cXJoZ1hxY0l2S08xY2JlNVVGM2dZN1BRenNIbVhYSVJhVmFlQW55U3Q2ZkQ4WjZuUFlZREdZcHFLZEhXM2RMejFLX0Q4RDh2M2FIeDYwTFIzV05OSEJqbE9yZzBEU19haWJIamVUNElkXzJSUkJ2Zlg2ZkRqQ2hYbkhzWnBHbmNiWDNTNFJYTnFvNEVzaklsWHA2Q21jTkUxaE56MFhobWtRYWNiVXM3YXk5NHRaajlPelk?oc=5",
        "source": "UToday",
        "published_at": "2026-11-03 08:00"
-      },
-      {
-       "title": "UT en Navitas starten schakeljaar voor Beethoven-student",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWtySzlYVXBBQUhHeEd2NUdMbzBHSVl0YmJFaEpHTkM3V0lEUHlXdEoyeWJnbFJ4RGowTWRyRmR3OFNhVDZRd2J4dEVjNUh5VVFfOUxfYk1jRlBjU25jY19LcU5aR3FMdzBaYzQ0Q3dsTy1ITlRoQ3d4YkJyTm9XMHl4RFRDVWJzODdpTmFMQjZZSXM?oc=5",
-       "source": "UToday",
-       "published_at": "2026-10-22 07:00"
       }
      ]
     }
@@ -234,133 +234,9 @@
    "key": "morocco",
    "title": "Morocco",
    "icon": "🇲🇦",
-   "note": null,
-   "clusters": [
-    {
-     "label": "إلى",
-     "articles": [
-      {
-       "title": "من 150 إلى 200 درهم .. ندرة الإبل والجفاف يهددان بالمزيد من الغلاء",
-       "url": "https://www.hespress.com/%d9%85%d9%86-150-%d8%a5%d9%84%d9%89-200-%d8%af%d8%b1%d9%87%d9%85-%d9%86%d8%af%d8%b1%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d9%84-%d9%88%d8%a7%d9%84%d8%ac%d9%81%d8%a7%d9%81-%d9%8a%d9%87%d8%af%d8%af%d8%a7-1857606.html",
-       "source": "Hespress",
-       "published_at": "2026-12-18 00:00"
-      },
-      {
-       "title": "أشرف داري يعود إلى حسابات الأهلي",
-       "url": "https://www.hespress.com/%d8%a3%d8%b4%d8%b1%d9%81-%d8%af%d8%a7%d8%b1%d9%8a-%d9%8a%d8%b9%d9%88%d8%af-%d8%a5%d9%84%d9%89-%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-1857689.html",
-       "source": "Hespress",
-       "published_at": "2026-12-17 23:09"
-      },
-      {
-       "title": "من الحكامة إلى التمويل .. ملفات ثقيلة أمام المدير الجديد للتكوين المهني",
-       "url": "https://www.hespress.com/%d9%85%d9%86-%d8%a7%d9%84%d8%ad%d9%83%d8%a7%d9%85%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%ab%d9%82%d9%8a%d9%84%d8%a9-%d8%a3%d9%85-1856866.html",
-       "source": "Hespress",
-       "published_at": "2026-12-17 21:00"
-      }
-     ]
-    },
-    {
-     "label": "Maroc",
-     "articles": [
-      {
-       "title": "Made in Europe : « Le Maroc sait défendre ses intérêts », assure Samir Belfkih",
-       "url": "https://telquel.ma/instant-t/2026/12/17/made-in-europe-le-maroc-sait-defendre-ses-interets-assure-samir-belfkih_2023473/",
-       "source": "TelQuel",
-       "published_at": "2026-12-17 18:00"
-      },
-      {
-       "title": "Maroc-Corée du Sud : les promesses et les limites d'un rapprochement",
-       "url": "https://telquel.ma/2026/12/17/maroc-coree-du-sud-les-promesses-et-les-limites-dun-rapprochement_2023407",
-       "source": "TelQuel",
-       "published_at": "2026-12-17 17:32"
-      }
-     ]
-    },
-    {
-     "label": "More headlines",
-     "articles": [
-      {
-       "title": "المغرب الفاسي يخسر مجهودات إبايي",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d9%81%d8%a7%d8%b3%d9%8a-%d9%8a%d8%ae%d8%b3%d8%b1-%d9%85%d8%ac%d9%87%d9%88%d8%af%d8%a7%d8%aa-%d8%a5%d8%a8%d8%a7%d9%8a%d9%8a-1857650.html",
-       "source": "Hespress",
-       "published_at": "2026-12-17 23:24"
-      },
-      {
-       "title": "صفنضلة تجمع بين إيفرست ولوتسي",
-       "url": "https://www.hespress.com/%d8%b5%d9%81%d9%86%d8%b6%d9%84%d8%a9-%d8%aa%d8%ac%d9%85%d8%b9-%d8%a8%d9%8a%d9%86-%d8%a5%d9%8a%d9%81%d8%b1%d8%b3%d8%aa-%d9%88%d9%84%d9%88%d8%aa%d8%b3%d9%8a-1857683.html",
-       "source": "Hespress",
-       "published_at": "2026-12-17 23:18"
-      },
-      {
-       "title": "حروب بلا نهاية .. تقرير دولي يرصد عجز العالم عن وقف النزاعات المسلحة",
-       "url": "https://www.hespress.com/%d8%ad%d8%b1%d9%88%d8%a8-%d8%a8%d9%84%d8%a7-%d9%86%d9%87%d8%a7%d9%8a%d8%a9-%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%af%d9%88%d9%84%d9%8a-%d9%8a%d8%b1%d8%b5%d8%af-%d8%b9%d8%ac%d8%b2-%d8%a7%d9%84%d8%b9-1856455.html",
-       "source": "Hespress",
-       "published_at": "2026-12-17 23:00"
-      },
-      {
-       "title": "مطرودو \"ابن طفيل\" أمام البرلمان",
-       "url": "https://www.hespress.com/%d9%85%d8%b7%d8%b1%d9%88%d8%af%d9%88-%d8%a7%d8%a8%d9%86-%d8%b7%d9%81%d9%8a%d9%84-%d8%a3%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-1857699.html",
-       "source": "Hespress",
-       "published_at": "2026-12-17 22:41"
-      },
-      {
-       "title": "برلمان أوروبا يندد بقمع الحريات بتونس",
-       "url": "https://www.hespress.com/%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d9%8a%d9%86%d8%af%d8%af-%d8%a8%d9%82%d9%85%d8%b9-%d8%a7%d9%84%d8%ad%d8%b1%d9%8a%d8%a7%d8%aa-%d8%a8%d8%aa%d9%88%d9%86%d8%b3-1857714.html",
-       "source": "Hespress",
-       "published_at": "2026-12-17 22:33"
-      },
-      {
-       "title": "الوداد ينهي \"نزاع الفندق\" بشكل ودي",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%88%d8%af%d8%a7%d8%af-%d9%8a%d9%86%d9%87%d9%8a-%d9%86%d8%b2%d8%a7%d8%b9-%d8%a7%d9%84%d9%81%d9%86%d8%af%d9%82-%d8%a8%d8%b4%d9%83%d9%84-%d9%88%d8%af%d9%8a-1857692.html",
-       "source": "Hespress",
-       "published_at": "2026-12-17 22:05"
-      },
-      {
-       "title": "رصيف الصحافة: باريك يستعد لخوض سباق قيادة \"حزب الصنبور\"",
-       "url": "https://www.hespress.com/%d8%b1%d8%b5%d9%8a%d9%81-%d8%a7%d9%84%d8%b5%d8%ad%d8%a7%d9%81%d8%a9-%d8%a8%d8%a7%d8%b1%d9%8a%d9%83-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%ae%d9%88%d8%b6-%d8%b3%d8%a8%d8%a7%d9%82-%d9%82%d9%8a%d8%a7-1857696.html",
-       "source": "Hespress",
-       "published_at": "2026-12-17 22:01"
-      },
-      {
-       "title": "ترامب: ليس لدي ما أخفي عن إبستين",
-       "url": "https://www.hespress.com/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d9%84%d9%8a%d8%b3-%d9%84%d8%af%d9%8a-%d9%85%d8%a7-%d8%a3%d8%ae%d9%81%d9%8a-%d8%b9%d9%86-%d8%a5%d8%a8%d8%b3%d8%aa%d9%8a%d9%86-1857675.html",
-       "source": "Hespress",
-       "published_at": "2026-12-17 21:30"
-      },
-      {
-       "title": "الهجرة تورط موظفا بميناء سيدي إفني",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%87%d8%ac%d8%b1%d8%a9-%d8%aa%d9%88%d8%b1%d8%b7-%d9%85%d9%88%d8%b8%d9%81%d8%a7-%d8%a8%d9%85%d9%8a%d9%86%d8%a7%d8%a1-%d8%b3%d9%8a%d8%af%d9%8a-%d8%a5%d9%81%d9%86%d9%8a-1857671.html",
-       "source": "Hespress",
-       "published_at": "2026-12-17 21:11"
-      },
-      {
-       "title": "Après le statu quo de BAM, le marché suspendu à l'inflation de novembre",
-       "url": "https://telquel.ma/2026/12/17/apres-le-statu-quo-de-bam-le-marche-suspendu-a-linflation-de-novembre_2023529",
-       "source": "TelQuel",
-       "published_at": "2026-12-17 18:32"
-      },
-      {
-       "title": "Mondial 2030 : le gouvernement approuve l’exonération pour la FIFA de certaines redevances douanières jusqu’en 2032",
-       "url": "https://telquel.ma/instant-t/2026/12/17/mondial-2030-le-gouvernement-approuve-lexoneration-pour-la-fifa-de-certaines-redevances-douanieres-jusquen-2032_2023542/",
-       "source": "TelQuel",
-       "published_at": "2026-12-17 18:30"
-      },
-      {
-       "title": "[Exclusif] Colère royale : 47 mesures et un compte à rebours signés Bjijou",
-       "url": "https://telquel.ma/2026/12/17/exclusif-colere-royale-47-mesures-et-un-compte-a-rebours-signes-bjijou_2023538",
-       "source": "TelQuel",
-       "published_at": "2026-12-17 17:35"
-      },
-      {
-       "title": "[Tribune] Violence numérique : l'exclusion silencieuse des femmes",
-       "url": "https://telquel.ma/2026/12/17/tribune-violence-numerique-lexclusion-silencieuse-des-femmes_2023518",
-       "source": "TelQuel",
-       "published_at": "2026-12-17 17:13"
-      }
-     ]
-    }
-   ],
-   "count": 18
+   "note": "Feeds unreachable right now.",
+   "clusters": [],
+   "count": 0
   },
   {
    "key": "netherlands",
@@ -369,8 +245,48 @@
    "note": null,
    "clusters": [
     {
-     "label": "",
+     "label": "Blijven",
      "articles": [
+      {
+       "title": "Valentijn Driessen: Waar blijven Oranje-dertigers als Memphis Depay en Virgil van Dijk?",
+       "url": "https://www.telegraaf.nl/sport/voetbal/valentijn-driessen-waar-blijven-oranje-dertigers-als-memphis-depay-en-virgil-van-dijk/166402899.html",
+       "source": "de Telegraaf",
+       "published_at": "2026-12-18 05:00"
+      },
+      {
+       "title": "Hoofdredactie: gevaarlijke schaduwoorlog van de Russen kan niet zonder antwoord blijven",
+       "url": "https://www.telegraaf.nl/opinie/hoofdredactie-gevaarlijke-schaduwoorlog-van-de-russen-kan-niet-zonder-antwoord-blijven/166386521.html",
+       "source": "de Telegraaf",
+       "published_at": "2026-12-18 05:00"
+      }
+     ]
+    },
+    {
+     "label": "Alleen",
+     "articles": [
+      {
+       "title": "Stadsverwarming gijzelt huishoudens met torenhoge energierekening: ’We kunnen niet overstappen, alleen dikkere truien aantrekken’",
+       "url": "https://www.telegraaf.nl/binnenland/stadsverwarming-gijzelt-huishoudens-met-torenhoge-energierekening-we-kunnen-niet-overstappen-alleen-dikkere-truien-aantrekken/166366481.html",
+       "source": "de Telegraaf",
+       "published_at": "2026-12-18 04:00"
+      },
+      {
+       "title": "Marcel Peereboom Voller: deze oorlog kent alleen maar burgerslachtoffers",
+       "url": "https://www.telegraaf.nl/opinie/marcel-peereboom-voller-deze-oorlog-kent-alleen-maar-burgerslachtoffers/166165349.html",
+       "source": "de Telegraaf",
+       "published_at": "2026-12-17 18:00"
+      }
+     ]
+    },
+    {
+     "label": "More headlines",
+     "articles": [
+      {
+       "title": "Tweede Kamer stemt in met inkomensafhankelijke bijdrage voor hulp aan huis",
+       "url": "https://www.nu.nl/binnenland/6420292/tweede-kamer-stemt-in-met-inkomensafhankelijke-bijdrage-voor-hulp-aan-huis.html",
+       "source": "NU.nl",
+       "published_at": "2026-12-18 04:58"
+      },
       {
        "title": "Trump noemt Vance en Rubio als droomduo voor presidentsverkiezingen",
        "url": "https://www.telegraaf.nl/buitenland/trump-noemt-vance-en-rubio-als-droomduo-voor-presidentsverkiezingen/166421335.html",
@@ -388,17 +304,11 @@
        "url": "https://www.telegraaf.nl/buitenland/belaagde-vs-minister-lutnick-zaait-verwarring-met-aanklacht-relaas-spionne-alice-huang-wegens-smokkel-van-chips/166408402.html",
        "source": "de Telegraaf",
        "published_at": "2026-12-17 19:14"
-      },
-      {
-       "title": "Marcel Peereboom Voller: deze oorlog kent alleen maar burgerslachtoffers",
-       "url": "https://www.telegraaf.nl/opinie/marcel-peereboom-voller-deze-oorlog-kent-alleen-maar-burgerslachtoffers/166165349.html",
-       "source": "de Telegraaf",
-       "published_at": "2026-12-17 18:00"
       }
      ]
     }
    ],
-   "count": 4
+   "count": 8
   },
   {
    "key": "mideast",
@@ -407,53 +317,36 @@
    "note": null,
    "clusters": [
     {
-     "label": "Gaza",
+     "label": "Egypt · Board",
      "articles": [
+      {
+       "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+       "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
+       "published_at": "2026-12-18 02:02"
+      },
       {
        "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
        "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
        "source": "Al Jazeera",
        "published_at": "2026-12-18 00:07"
-      },
-      {
-       "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-       "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-17 18:17"
       }
      ]
     },
     {
-     "label": "Iran · Tankers",
+     "label": "Iran",
      "articles": [
+      {
+       "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+       "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-18 01:28"
+      },
       {
        "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
        "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
        "source": "Al Jazeera",
        "published_at": "2026-12-18 00:00"
-      },
-      {
-       "title": "Iran attacks most tankers in single day since start of war",
-       "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-17 19:44"
-      }
-     ]
-    },
-    {
-     "label": "Israeli",
-     "articles": [
-      {
-       "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-       "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-17 20:39"
-      },
-      {
-       "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
-       "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-17 19:22"
       }
      ]
     },
@@ -461,21 +354,21 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "Iranian FM visits western Africa to build trade and security relations",
-       "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+       "title": "Israelis block roads in violent anti-government protests",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-17 20:20"
+       "published_at": "2026-12-18 03:53"
       },
       {
-       "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "published_at": "2026-12-17 15:55"
+       "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+       "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-17 20:39"
       }
      ]
     }
    ],
-   "count": 8
+   "count": 6
   },
   {
    "key": "ukraine",
@@ -486,6 +379,12 @@
     {
      "label": "Russian · Ukraine",
      "articles": [
+      {
+       "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+       "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-18 03:39"
+      },
       {
        "title": "Russian agents targeting Finnish government employees in phishing campaign, intelligence service says",
        "url": "https://kyivindependent.com/russian-agents-targeting-finnish-government-employees-in-phishing-campaign-intelligence-service-says/",
@@ -509,18 +408,18 @@
        "url": "https://kyivindependent.com/exclusive-russian-losses-in-ukraine-include-thousands-of-ukrainians-from-occupied-territories-research-shows/",
        "source": "Kyiv Independent",
        "published_at": "2026-12-17 19:08"
-      },
-      {
-       "title": "Russian proxies allow child marriage from 14 in occupied Zaporizhzhia Oblast to boost control, expert says",
-       "url": "https://kyivindependent.com/russian-proxies-allow-child-marriage-from-14-in-occupied-zaporizhzhia-oblast-to-boost-control-expert-says/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-17 18:50"
       }
      ]
     },
     {
-     "label": "Ukraine",
+     "label": "Ukraine · Key",
      "articles": [
+      {
+       "title": "Railway traffic suspended on Crimean Bridge as Ukraine reportedly targets key crossing again",
+       "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-18 02:01"
+      },
       {
        "title": "'Hope dies at the end' — Triumph and heartbreak meet at Ukraine's largest POW exchange",
        "url": "https://kyivindependent.com/hope-dies-at-the-end-triumph-and-heartbreak-meet-at-ukraines-largest-pow-exchange/",
@@ -545,16 +444,16 @@
      "label": "Russia",
      "articles": [
       {
+       "title": "Russia overspends on military by 54% in 2026, Reuters reports",
+       "url": "https://kyivindependent.com/russia-overspends-on-military-by-54-in-2026-reuters-reports/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-18 01:11"
+      },
+      {
        "title": "'Russia wants to keep the war going' — Peace talks should not be put off until April, Zelensky says",
        "url": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/",
        "source": "Kyiv Independent",
        "published_at": "2026-12-17 21:29"
-      },
-      {
-       "title": "EU passes new Russia sanctions package, but the system is showing signs of fatigue",
-       "url": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-17 17:47"
       }
      ]
     },
@@ -562,16 +461,10 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says",
-       "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
+       "title": "Russian proxies allow child marriage from 14 in occupied Zaporizhzhia Oblast to boost control, expert says",
+       "url": "https://kyivindependent.com/russian-proxies-allow-child-marriage-from-14-in-occupied-zaporizhzhia-oblast-to-boost-control-expert-says/",
        "source": "Kyiv Independent",
-       "published_at": "2026-12-17 18:21"
-      },
-      {
-       "title": "EU court backs sanctions against Russian oligarchs, overturning earlier ruling",
-       "url": "https://kyivindependent.com/eu-court-backs-sanctions-against-russian-oligarchs-overturning-earlier-ruling/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-17 17:41"
+       "published_at": "2026-12-17 18:50"
       }
      ]
     }
