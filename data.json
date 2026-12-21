@@ -1,12 +1,12 @@
 {
  "date": "Monday 21 December 2026",
- "generated_at": "02:29 UTC",
+ "generated_at": "09:34 UTC",
  "error": null,
- "total_stories": 72,
+ "total_stories": 70,
  "fx": {
   "pair": "EUR/MAD",
   "rate": 11.067,
-  "change_pct": 0.24
+  "change_pct": 0.0
  },
  "lanes": [
   {
@@ -15,52 +15,6 @@
    "icon": "🤖",
    "note": null,
    "clusters": [
-    {
-     "label": "Anthropic",
-     "articles": [
-      {
-       "title": "Anthropic's developer backlash has officially broken a GitHub record",
-       "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-       "source": "Hacker News",
-       "published_at": "2026-12-21 00:50"
-      },
-      {
-       "title": "Block Anthropic traffic from your websites",
-       "url": "https://github.com/LEXUGE/robotic",
-       "source": "Hacker News",
-       "published_at": "2026-12-20 12:37"
-      },
-      {
-       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-       "source": "Verge AI",
-       "published_at": "2026-12-18 13:00"
-      }
-     ]
-    },
-    {
-     "label": "Flash",
-     "articles": [
-      {
-       "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview · 749 ♥",
-       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-       "source": "HF new models",
-       "published_at": "2026-12-16 13:27"
-      },
-      {
-       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 · 4336 ♥",
-       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-       "source": "HF new models",
-       "published_at": "2026-12-12 15:40"
-      },
-      {
-       "title": "ACE-Music/ACE-Music-V1-Flash · 1284 ♥",
-       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-       "source": "HF new models",
-       "published_at": "2026-12-11 04:24"
-      }
-     ]
-    },
     {
      "label": "Openai",
      "articles": [
@@ -79,25 +33,65 @@
      ]
     },
     {
-     "label": "Got",
+     "label": "Test",
      "articles": [
       {
-       "title": "I got a live feed of everyone's Gemini chat titles",
-       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-       "source": "Hacker News",
-       "published_at": "2026-12-20 19:52"
+       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+       "source": "Verge AI",
+       "published_at": "2026-12-18 13:00"
       },
       {
-       "title": "The year AI got better, and the backlash got worse",
-       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
        "source": "Verge AI",
-       "published_at": "2026-12-19 15:00"
+       "published_at": "2026-12-18 02:01"
+      }
+     ]
+    },
+    {
+     "label": "Nvidia · Nemotron",
+     "articles": [
+      {
+       "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B · 547 ♥",
+       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+       "source": "HF new models",
+       "published_at": "2026-12-18 05:31"
+      },
+      {
+       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+       "source": "HuggingFace",
+       "published_at": "2026-12-18 05:00"
+      }
+     ]
+    },
+    {
+     "label": "Preview · Nemochonk",
+     "articles": [
+      {
+       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview · 2060 ♥",
+       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+       "source": "HF new models",
+       "published_at": "2026-12-16 13:29"
+      },
+      {
+       "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview · 764 ♥",
+       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+       "source": "HF new models",
+       "published_at": "2026-12-16 13:27"
       }
      ]
     },
     {
      "label": "More headlines",
      "articles": [
+      {
+       "title": "The year AI got better, and the backlash got worse",
+       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+       "source": "Verge AI",
+       "published_at": "2026-12-19 15:00"
+      },
       {
        "title": "Of course AI can’t make GTA VI",
        "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -111,37 +105,43 @@
        "published_at": "2026-12-18 23:04"
       },
       {
-       "title": "Mistral 5 Architecture Notes",
-       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-       "source": "Hacker News",
-       "published_at": "2026-12-18 14:51"
-      },
-      {
-       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-       "source": "HuggingFace",
-       "published_at": "2026-12-18 05:00"
-      },
-      {
-       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-       "source": "Verge AI",
-       "published_at": "2026-12-18 02:01"
-      },
-      {
-       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview · 2013 ♥",
-       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+       "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF · 521 ♥",
+       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
        "source": "HF new models",
-       "published_at": "2026-12-16 13:29"
+       "published_at": "2026-12-18 22:10"
       },
       {
-       "title": "LoyalAI/loyal-6gb · 645 ♥",
+       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+       "source": "HuggingFace",
+       "published_at": "2026-12-18 00:00"
+      },
+      {
+       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+       "source": "HuggingFace",
+       "published_at": "2026-12-17 19:24"
+      },
+      {
+       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+       "source": "HuggingFace",
+       "published_at": "2026-12-17 17:52"
+      },
+      {
+       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+       "source": "HuggingFace",
+       "published_at": "2026-12-17 00:00"
+      },
+      {
+       "title": "LoyalAI/loyal-6gb · 662 ♥",
        "url": "https://huggingface.co/LoyalAI/loyal-6gb",
        "source": "HF new models",
        "published_at": "2026-12-16 02:51"
       },
       {
-       "title": "apple/FLiTo · 649 ♥",
+       "title": "apple/FLiTo · 669 ♥",
        "url": "https://huggingface.co/apple/FLiTo",
        "source": "HF new models",
        "published_at": "2026-12-14 20:22"
@@ -235,22 +235,50 @@
      "label": "المغرب",
      "articles": [
       {
-       "title": "رسالة تذكر ماكرون باحترام المغرب",
-       "url": "https://www.hespress.com/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%aa%d8%b0%d9%83%d8%b1-%d9%85%d8%a7%d9%83%d8%b1%d9%88%d9%86-%d8%a8%d8%a7%d8%ad%d8%aa%d8%b1%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1858829.html",
+       "title": "أسعار المواد الغذائية ترتفع في المغرب",
+       "url": "https://www.hespress.com/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af-%d8%a7%d9%84%d8%ba%d8%b0%d8%a7%d8%a6%d9%8a%d8%a9-%d8%aa%d8%b1%d8%aa%d9%81%d8%b9-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1859282.html",
        "source": "Hespress",
-       "published_at": "2026-12-21 02:20"
+       "published_at": "2026-12-21 09:03"
       },
       {
-       "title": "على وقع \"صنع في أوروبا\" .. المغرب يخطط من أجل حماية مستقبل الصناعة",
-       "url": "https://www.hespress.com/%d8%b9%d9%84%d9%89-%d9%88%d9%82%d8%b9-%d8%b5%d9%86%d8%b9-%d9%81%d9%8a-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%ae%d8%b7%d8%b7-%d9%85%d9%86-%d8%a3-1858001.html",
+       "title": "افتحاص وطني يكشف وضعية البرامج والصفقات الفلاحية في أنحاء المغرب",
+       "url": "https://www.hespress.com/%d8%a7%d9%81%d8%aa%d8%ad%d8%a7%d8%b5-%d9%88%d8%b7%d9%86%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d9%88%d8%b6%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-%d9%88%d8%a7%d9%84%d8%b5%d9%81%d9%82-1858942.html",
        "source": "Hespress",
-       "published_at": "2026-12-21 02:00"
+       "published_at": "2026-12-21 09:00"
+      }
+     ]
+    },
+    {
+     "label": "أنشطة",
+     "articles": [
+      {
+       "title": "الصين: \"الدالاي لاما\" ينخرط في أنشطة انفصالية",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d8%af%d8%a7%d9%84%d8%a7%d9%8a-%d9%84%d8%a7%d9%85%d8%a7-%d9%8a%d9%86%d8%ae%d8%b1%d8%b7-%d9%81%d9%8a-%d8%a3%d9%86%d8%b4%d8%b7%d8%a9-%d8%a7%d9%86%d9%81-1859273.html",
+       "source": "Hespress",
+       "published_at": "2026-12-21 08:34"
       },
       {
-       "title": "تقرير: مسارات للكوكايين قبالة المغرب",
-       "url": "https://www.hespress.com/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d9%85%d8%b3%d8%a7%d8%b1%d8%a7%d8%aa-%d9%84%d9%84%d9%83%d9%88%d9%83%d8%a7%d9%8a%d9%8a%d9%86-%d9%82%d8%a8%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1858883.html",
+       "title": "\"تفويت أنشطة\" ينتظر مجلس المنافسة",
+       "url": "https://www.hespress.com/%d8%aa%d9%81%d9%88%d9%8a%d8%aa-%d8%a3%d9%86%d8%b4%d8%b7%d8%a9-%d9%8a%d9%86%d8%aa%d8%b8%d8%b1-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d9%81%d8%b3%d8%a9-1859205.html",
        "source": "Hespress",
-       "published_at": "2026-12-20 23:11"
+       "published_at": "2026-12-21 06:42"
+      }
+     ]
+    },
+    {
+     "label": "توقعات",
+     "articles": [
+      {
+       "title": "مع اقتراب السنة الجديدة .. توقعات الأبراج تستقطب الباحثين عن \"الطمأنينة\"",
+       "url": "https://www.hespress.com/%d9%85%d8%b9-%d8%a7%d9%82%d8%aa%d8%b1%d8%a7%d8%a8-%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%a8%d8%b1%d8%a7-1859091.html",
+       "source": "Hespress",
+       "published_at": "2026-12-21 08:00"
+      },
+      {
+       "title": "توقعات طقس اليوم الاثنين بالمغرب",
+       "url": "https://www.hespress.com/%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%b7%d9%82%d8%b3-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%a7%d8%ab%d9%86%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-86-1858991.html",
+       "source": "Hespress",
+       "published_at": "2026-12-21 07:31"
       }
      ]
     },
@@ -258,58 +286,46 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "إحتارين يكشف رفض عرض الوداد",
-       "url": "https://www.hespress.com/%d8%a5%d8%ad%d8%aa%d8%a7%d8%b1%d9%8a%d9%86-%d9%8a%d9%83%d8%b4%d9%81-%d8%b1%d9%81%d8%b6-%d8%b9%d8%b1%d8%b6-%d8%a7%d9%84%d9%88%d8%af%d8%a7%d8%af-1859211.html",
+       "title": "الفنان المصري محمد منير في ذمة الله",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%81%d9%86%d8%a7%d9%86-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d9%85%d8%ad%d9%85%d8%af-%d9%85%d9%86%d9%8a%d8%b1-%d9%81%d9%8a-%d8%b0%d9%85%d8%a9-%d8%a7%d9%84%d9%84%d9%87-1859287.html",
        "source": "Hespress",
-       "published_at": "2026-12-21 01:41"
+       "published_at": "2026-12-21 09:22"
       },
       {
-       "title": "مغاربة يدرسون \"نجاح زراعة الكلى\"",
-       "url": "https://www.hespress.com/%d9%85%d8%ba%d8%a7%d8%b1%d8%a8%d8%a9-%d9%8a%d8%af%d8%b1%d8%b3%d9%88%d9%86-%d9%86%d8%ac%d8%a7%d8%ad-%d8%b2%d8%b1%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%83%d9%84%d9%89-1858835.html",
-       "source": "Hespress",
-       "published_at": "2026-12-21 01:19"
+       "title": "Investir dans la santé : le prix de la paranoïa bureaucratique",
+       "url": "https://telquel.ma/2026/12/21/paranoia-bureaucratique-le-controle-contre-la-sante-publique_2023746",
+       "source": "TelQuel",
+       "published_at": "2026-12-21 09:16"
       },
       {
-       "title": "حكاية من \"التضامن العربي\" عن احتضان اليمن لمحمد بن عبد الكريم الخطابي",
-       "url": "https://www.hespress.com/%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d8%b6%d8%a7%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d8%b9%d9%86-%d8%a7%d8%ad%d8%aa%d8%b6%d8%a7%d9%86-%d8%a7%d9%84%d9%8a%d9%85-1858799.html",
+       "title": "قصف إسرائيلي يسقط قتلى بمدينة غزة",
+       "url": "https://www.hespress.com/%d9%82%d8%b5%d9%81-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d9%8a%d8%b3%d9%82%d8%b7-%d9%82%d8%aa%d9%84%d9%89-%d8%a8%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%ba%d8%b2%d8%a9-1859271.html",
        "source": "Hespress",
-       "published_at": "2026-12-21 01:00"
+       "published_at": "2026-12-21 08:48"
       },
       {
-       "title": "قضاء إيطاليا يحقق في مقتل مغربية",
-       "url": "https://www.hespress.com/%d9%82%d8%b6%d8%a7%d8%a1-%d8%a5%d9%8a%d8%b7%d8%a7%d9%84%d9%8a%d8%a7-%d9%8a%d8%ad%d9%82%d9%82-%d9%81%d9%8a-%d9%85%d9%82%d8%aa%d9%84-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a%d8%a9-1859207.html",
+       "title": "في انتظار العلاج",
+       "url": "https://www.hespress.com/%d9%81%d9%8a-%d8%a7%d9%86%d8%aa%d8%b8%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d8%ac-1859214.html",
        "source": "Hespress",
-       "published_at": "2026-12-21 00:33"
+       "published_at": "2026-12-21 08:36"
       },
       {
-       "title": "نتائج القسم الثاني لكرة القدم بالمغرب",
-       "url": "https://www.hespress.com/%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d8%a7%d9%84%d9%82%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d9%84%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d9%85-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-32-1859150.html",
+       "title": "حارث يتألق بهدف وتمريرة حاسمة",
+       "url": "https://www.hespress.com/%d8%ad%d8%a7%d8%b1%d8%ab-%d9%8a%d8%aa%d8%a3%d9%84%d9%82-%d8%a8%d9%87%d8%af%d9%81-%d9%88%d8%aa%d9%85%d8%b1%d9%8a%d8%b1%d8%a9-%d8%ad%d8%a7%d8%b3%d9%85%d8%a9-1859265.html",
        "source": "Hespress",
-       "published_at": "2026-12-21 00:22"
+       "published_at": "2026-12-21 08:26"
       },
       {
-       "title": "تحولات جمركية أمريكية تضع التجارة العالمية على صفيح ساخن في 2027",
-       "url": "https://www.hespress.com/%d8%aa%d8%ad%d9%88%d9%84%d8%a7%d8%aa-%d8%ac%d9%85%d8%b1%d9%83%d9%8a%d8%a9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d8%b6%d8%b9-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9-1858869.html",
+       "title": "\"محكمة لاهاي\" تؤيد احتجاز مغربي",
+       "url": "https://www.hespress.com/%d9%85%d8%ad%d9%83%d9%85%d8%a9-%d9%84%d8%a7%d9%87%d8%a7%d9%8a-%d8%aa%d8%a4%d9%8a%d8%af-%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%b2-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-1859244.html",
        "source": "Hespress",
-       "published_at": "2026-12-21 00:00"
+       "published_at": "2026-12-21 07:27"
       },
       {
-       "title": "شرطة ورزازات تطيح بتجار مخدرات",
-       "url": "https://www.hespress.com/%d8%a3%d9%85%d9%86-%d9%88%d8%b1%d8%b2%d8%a7%d8%b2%d8%a7%d8%aa-%d9%8a%d8%b7%d9%8a%d8%ad-%d8%a8%d8%aa%d8%ac%d8%a7%d8%b1-%d9%85%d8%ae%d8%af%d8%b1%d8%a7%d8%aa-1859255.html",
+       "title": "راشدي: لا يمكن بناء \"مغرب المستقبل\" دون علوم إنسانية واجتماعية قوية",
+       "url": "https://www.hespress.com/%d8%b1%d8%a7%d8%b4%d8%af%d9%8a-%d9%84%d8%a7-%d9%8a%d9%85%d9%83%d9%86-%d8%a8%d9%86%d8%a7%d8%a1-%d9%85%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d8%af%d9%88%d9%86-%d8%b9-1858967.html",
        "source": "Hespress",
-       "published_at": "2026-12-20 23:41"
-      },
-      {
-       "title": "الركراكي يحذر لاعبي رين من العطلة",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%b1%d9%83%d8%b1%d8%a7%d9%83%d9%8a-%d9%8a%d8%ad%d8%b0%d8%b1-%d9%84%d8%a7%d8%b9%d8%a8%d9%8a-%d8%b1%d9%8a%d9%86-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d8%b7%d9%84%d8%a9-1859165.html",
-       "source": "Hespress",
-       "published_at": "2026-12-20 23:32"
-      },
-      {
-       "title": "\"المينورسو\" تدخل مرحلة تصفية الممتلكات .. وإيطاليا تستقبل مئات المعدات",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d9%8a%d9%86%d9%88%d8%b1%d8%b3%d9%88-%d8%aa%d8%af%d8%ae%d9%84-%d9%85%d8%b1%d8%ad%d9%84%d8%a9-%d8%aa%d8%b5%d9%81%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d9%85%d8%aa%d9%84%d9%83%d8%a7%d8%aa-1858986.html",
-       "source": "Hespress",
-       "published_at": "2026-12-20 23:00"
+       "published_at": "2026-12-21 07:00"
       },
       {
        "title": "L'Inde veut renforcer ses échanges avec le Maroc après son accord avec l'UE",
@@ -340,12 +356,6 @@
        "url": "https://telquel.ma/instant-t/2026/12/18/a-tan-tan-les-far-et-lafricom-testent-levacuation-de-blesses-par-avion-autonome_2023761/",
        "source": "TelQuel",
        "published_at": "2026-12-18 16:30"
-      },
-      {
-       "title": "Défiance envers l'hôpital public : T4H prescrit six leviers",
-       "url": "https://telquel.ma/2026/12/18/defiance-envers-lhopital-public-t4h-prescrit-six-leviers_2023786",
-       "source": "TelQuel",
-       "published_at": "2026-12-18 16:20"
       }
      ]
     }
@@ -362,21 +372,15 @@
      "label": "",
      "articles": [
       {
-       "title": "Arsenal wint kraker en veroordeelt rivaal Manchester United tot laatste plaats in Premier League",
-       "url": "https://www.telegraaf.nl/sport/voetbal/arsenal-wint-kraker-en-veroordeelt-rivaal-manchester-united-tot-laatste-plaats-in-premier-league/166543587.html",
-       "source": "de Telegraaf",
-       "published_at": "2026-12-20 18:24"
-      },
-      {
-       "title": "Wouter de Winther over coalitie: ’Borstklopperij ongepast’",
-       "url": "https://www.telegraaf.nl/video/wouter-de-winther-over-coalitie-borstklopperij-ongepast/166495799.html",
-       "source": "de Telegraaf",
-       "published_at": "2026-12-20 17:51"
+       "title": "Consumentenbond vindt jaarafrekeningen energieverbruik veel te onduidelijk",
+       "url": "https://www.nu.nl/economie/6420575/consumentenbond-vindt-jaarafrekeningen-energieverbruik-veel-te-onduidelijk.html",
+       "source": "NU.nl",
+       "published_at": "2026-12-21 09:12"
       }
      ]
     }
    ],
-   "count": 2
+   "count": 1
   },
   {
    "key": "mideast",
@@ -385,31 +389,19 @@
    "note": null,
    "clusters": [
     {
-     "label": "Hezbollah · Protest",
+     "label": "Beirut · Supporters",
      "articles": [
       {
-       "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+       "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+       "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-21 00:51"
-      },
-      {
-       "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-20 23:32"
-      },
-      {
-       "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-20 19:32"
+       "published_at": "2026-12-21 08:28"
       },
       {
        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
        "source": "BBC World",
-       "published_at": "2026-12-20 17:57"
+       "published_at": "2026-12-21 03:20"
       },
       {
        "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
@@ -420,53 +412,59 @@
      ]
     },
     {
-     "label": "War",
+     "label": "Israel",
      "articles": [
       {
-       "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+       "title": "How Israel turned Jordan’s water scarcity into political dependency",
+       "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-21 00:00"
+       "published_at": "2026-12-21 07:58"
       },
       {
-       "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+       "title": "Israel suspected in Iranian scientist assassination",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-20 20:47"
+       "published_at": "2026-12-21 04:47"
+      },
+      {
+       "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-21 00:51"
       }
      ]
     },
     {
-     "label": "Who",
+     "label": "Iran",
      "articles": [
       {
-       "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-       "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+       "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+       "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-20 20:19"
+       "published_at": "2026-12-21 08:37"
       },
       {
-       "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+       "title": "Iran’s security establishment is taking over rationing and losing cover",
+       "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-20 17:39"
+       "published_at": "2026-12-21 08:03"
       }
      ]
     },
     {
-     "label": "Israeli",
+     "label": "Saudi · Led",
      "articles": [
       {
-       "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-       "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+       "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-20 18:37"
+       "published_at": "2026-12-21 08:24"
       },
       {
-       "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+       "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-20 18:25"
+       "published_at": "2026-12-21 02:25"
       }
      ]
     },
@@ -474,15 +472,15 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "What will the end of the UN mission in Lebanon mean?",
-       "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+       "title": "Gaza at a crossroads: Can Palestinians move beyond survival?",
+       "url": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-20 21:16"
+       "published_at": "2026-12-21 09:02"
       }
      ]
     }
    ],
-   "count": 12
+   "count": 11
   },
   {
    "key": "ukraine",
@@ -491,20 +489,60 @@
    "note": null,
    "clusters": [
     {
-     "label": "Ukraine · Crimean",
+     "label": "Ukraine · Strikes",
      "articles": [
       {
-       "title": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
-       "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
+       "title": "Russian attacks kill 6, injure 26 across Ukraine over past day as Moscow continues devastating strikes on Zaporizhzhia",
+       "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/",
        "source": "Kyiv Independent",
-       "published_at": "2026-12-21 02:25"
+       "published_at": "2026-12-21 08:54"
+      },
+      {
+       "title": "General Staff: Russia has lost 1,698,574 troops in Ukraine since Feb. 24, 2022",
+       "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-698-574-troops-in-ukraine-since-feb-24-2022/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-21 08:00"
       },
       {
        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
        "source": "BBC World",
-       "published_at": "2026-12-20 22:19"
+       "published_at": "2026-12-21 06:32"
       },
+      {
+       "title": "Could David Lisnard derail Le Pen's path to power — and preserve French support for Ukraine?",
+       "url": "https://kyivindependent.com/could-david-lisnard-derail-le-pens-path-to-power-and-preserve-french-support-for-ukraine/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-21 06:09"
+      },
+      {
+       "title": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
+       "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-21 02:25"
+      }
+     ]
+    },
+    {
+     "label": "Russia",
+     "articles": [
+      {
+       "title": "Drone attacks reported across southern Russia, Krasnodar advises children to stay home from school",
+       "url": "https://kyivindependent.com/drone-attacks-reported-across-southern-russia-krasnodar-advises-children-to-stay-home-from-school/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-21 05:45"
+      },
+      {
+       "title": "Russia 'tormenting' Zaporizhzhia as energy strikes mount, Zelensky says",
+       "url": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-20 16:11"
+      }
+     ]
+    },
+    {
+     "label": "Zelensky · Ukraine",
+     "articles": [
       {
        "title": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
        "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
@@ -512,39 +550,10 @@
        "published_at": "2026-12-20 21:47"
       },
       {
-       "title": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
-       "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-20 20:48"
-      },
-      {
-       "title": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula",
-       "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-20 18:29"
-      }
-     ]
-    },
-    {
-     "label": "Zelensky",
-     "articles": [
-      {
        "title": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
        "url": "https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/",
        "source": "Kyiv Independent",
        "published_at": "2026-12-20 17:31"
-      },
-      {
-       "title": "Russia 'tormenting' Zaporizhzhia as energy strikes mount, Zelensky says",
-       "url": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-20 16:11"
-      },
-      {
-       "title": "Zelensky announces almost 10 billion euros in EU aid to come by end of 2026",
-       "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-20 15:09"
       }
      ]
     },
@@ -558,22 +567,16 @@
        "published_at": "2026-12-20 23:39"
       },
       {
-       "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-       "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-20 16:46"
+       "title": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
+       "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-20 20:48"
       },
       {
-       "title": "Le Pen says she wouldn't cut all Ukraine aid if elected, but rules out new financial commitments",
-       "url": "https://kyivindependent.com/le-pen-says-she-wouldnt-cut-all-ukraine-aid-if-elected-but-rules-out-new-financial-commitments/",
+       "title": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula",
+       "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/",
        "source": "Kyiv Independent",
-       "published_at": "2026-12-20 15:52"
-      },
-      {
-       "title": "Kyrgyzstan bows to EU's crypto sanctions pressure, Ukraine says",
-       "url": "https://kyivindependent.com/kyrgyzstan-bows-to-eus-crypto-sanctions-pressure-ukraine-says/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-20 12:20"
+       "published_at": "2026-12-20 18:29"
       }
      ]
     }
