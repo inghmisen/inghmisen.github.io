@@ -1,12 +1,12 @@
 {
- "date": "Sunday 27 December 2026",
- "generated_at": "22:04 UTC",
+ "date": "Monday 28 December 2026",
+ "generated_at": "02:17 UTC",
  "error": null,
- "total_stories": 74,
+ "total_stories": 71,
  "fx": {
   "pair": "EUR/MAD",
-  "rate": 11.014,
-  "change_pct": 0.0
+  "rate": 11.017,
+  "change_pct": 0.03
  },
  "lanes": [
   {
@@ -15,6 +15,23 @@
    "icon": "🤖",
    "note": null,
    "clusters": [
+    {
+     "label": "Level",
+     "articles": [
+      {
+       "title": "AI debt insurance cost surges to record level",
+       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+       "source": "Hacker News",
+       "published_at": "2026-12-27 19:28"
+      },
+      {
+       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+       "source": "HuggingFace",
+       "published_at": "2026-12-18 00:00"
+      }
+     ]
+    },
     {
      "label": "Nvidia",
      "articles": [
@@ -25,7 +42,7 @@
        "published_at": "2026-12-27 13:29"
       },
       {
-       "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B · 1208 ♥",
+       "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B · 1232 ♥",
        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
        "source": "HF new models",
        "published_at": "2026-12-18 05:31"
@@ -67,37 +84,8 @@
      ]
     },
     {
-     "label": "Agentic",
-     "articles": [
-      {
-       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-       "source": "HuggingFace",
-       "published_at": "2026-12-21 17:08"
-      },
-      {
-       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-       "source": "HuggingFace",
-       "published_at": "2026-12-18 00:00"
-      }
-     ]
-    },
-    {
      "label": "More headlines",
      "articles": [
-      {
-       "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-       "source": "Hacker News",
-       "published_at": "2026-12-27 15:01"
-      },
-      {
-       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-       "url": "https://www.nippon.com/en/articles/-/58275",
-       "source": "Hacker News",
-       "published_at": "2026-12-27 09:16"
-      },
       {
        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
@@ -111,22 +99,28 @@
        "published_at": "2026-12-24 10:50"
       },
       {
-       "title": "inclusionAI/Ling-3.3-flash · 432 ♥",
+       "title": "inclusionAI/Ling-3.3-flash · 452 ♥",
        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
        "source": "HF new models",
        "published_at": "2026-12-24 06:30"
       },
       {
-       "title": "FermionResearch/Neutrino-2 · 616 ♥",
+       "title": "FermionResearch/Neutrino-2 · 632 ♥",
        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
        "source": "HF new models",
        "published_at": "2026-12-23 13:48"
       },
       {
-       "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF · 569 ♥",
+       "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF · 601 ♥",
        "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
        "source": "HF new models",
        "published_at": "2026-12-21 21:54"
+      },
+      {
+       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+       "source": "HuggingFace",
+       "published_at": "2026-12-21 17:08"
       },
       {
        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -135,13 +129,19 @@
        "published_at": "2026-12-17 19:24"
       },
       {
-       "title": "TelegramMessenger/TinyASR · 563 ♥",
+       "title": "TelegramMessenger/TinyASR · 651 ♥",
        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
        "source": "HF new models",
        "published_at": "2026-12-17 03:48"
       },
       {
-       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview · 2942 ♥",
+       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+       "source": "HuggingFace",
+       "published_at": "2026-12-17 00:00"
+      },
+      {
+       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview · 2973 ♥",
        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
        "source": "HF new models",
        "published_at": "2026-12-16 13:29"
@@ -184,6 +184,12 @@
        "published_at": "2026-12-18 11:35"
       },
       {
+       "title": "De U-Today Eindejaarsquiz 2026",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wWFl0aUg3X1hSSzZXLWdmak02SjFZOW9tMjRrMVB3U2lWSFRwZkNQT3ZMY3RzaVJkdjFsYi1WQWkwb1BialVwTVFQM2NfX2VDX3hueDc2ZVVZaUdueDVaYXg5TmtJYXhxTklDNm1uaEdoMXl1VVA0cU53?oc=5",
+       "source": "UToday",
+       "published_at": "2026-12-14 07:30"
+      },
+      {
        "title": "Twente loopt achter als techregio? ‘Ik maak me geen zorgen’",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWt6anZsMWV4RWhkU1NQdXRndFJzVkR2bWROaWJhUjhxZ1N2Y1E1b1VxZnN3U2xiSnd3RGdXMFF6NWozQkNqeWtKZHloNGtfbHhuMGk3anNyWm93VWdESVNYNHNrcjBpNWlmeTVZTWdwcTUtbzhkcVdMNFFaekpQSlg0c3VyNVdVVC1FT3BpSm45ZG8?oc=5",
        "source": "UToday",
@@ -218,12 +224,6 @@
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYjVxTVBBRmlTYlQ3NjlwNkFwOEROd0c3MGQ5QnAtZFkta0cxa1VfQnV6RXRmajc2Tngzb3REcEpDVHhmck9NLXBlNnRHYlRRUGJpbHZTNENtYlMxa2NfX3l0cEdCMEg3QWdRb2xNeFBwbmhIUkJmU2pGeXJuRWZoV1ZDQ2VVUzg3SGgwLVZaeEFoVm5MX0ZxUDMzSkUyMjU4dmJPWHlYNGJRUDNWM3VNUkFfRQ?oc=5",
        "source": "UToday",
        "published_at": "2026-10-07 07:00"
-      },
-      {
-       "title": "UT’er kraakt twintig jaar oud wiskundeprobleem",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbVg5WVlNWkxoeWcyZS1xSjdjam9ab0RGR1hWMXpkTnhBNHR0SUQyaXZVN2Jza016N1JvQmtzdTBjMmhlSE13Y01UaUJtOEdRbUtlNWhVTGc1UTJPRy1NTk5YNHBncEFkVjhMRzNtLVkyNVowMnlJUFF1UUhETEhqUTRTQ18?oc=5",
-       "source": "UToday",
-       "published_at": "2026-08-25 07:00"
       }
      ]
     }
@@ -236,23 +236,6 @@
    "icon": "🇲🇦",
    "note": null,
    "clusters": [
-    {
-     "label": "الرياضي",
-     "articles": [
-      {
-       "title": "نادي الرجاء الرياضي ينعى بوزرواطة",
-       "url": "https://www.hespress.com/%d9%86%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a-%d9%8a%d9%86%d8%b9%d9%89-%d8%a8%d9%88%d8%b2%d8%b1%d9%88%d8%a7%d8%b7%d8%a9-1862571.html",
-       "source": "Hespress",
-       "published_at": "2026-12-27 20:32"
-      },
-      {
-       "title": "\"ريمونتادا\" تنقذ فريق الوداد الرياضي من الخسارة أمام حسنية أكادير",
-       "url": "https://www.hespress.com/%d8%b1%d9%8a%d9%85%d9%88%d9%86%d8%aa%d8%a7%d8%af%d8%a7-%d8%aa%d9%86%d9%82%d8%b0-%d9%81%d8%b1%d9%8a%d9%82-%d8%a7%d9%84%d9%88%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a-%d9%85-1862579.html",
-       "source": "Hespress",
-       "published_at": "2026-12-27 20:21"
-      }
-     ]
-    },
     {
      "label": "Rabat",
      "articles": [
@@ -291,64 +274,76 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "العداء الساعي يتوج بسباق في فرنسا",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%b9%d8%af%d8%a7%d8%a1-%d8%a7%d9%84%d8%b3%d8%a7%d8%b9%d9%8a-%d9%8a%d8%aa%d9%88%d8%ac-%d8%a8%d8%b3%d8%a8%d8%a7%d9%82-%d9%81%d9%8a-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-1862601.html",
+       "title": "تراكم النفايات يفرض غرامات مالية على شركات النظافة في الدار البيضاء",
+       "url": "https://www.hespress.com/%d8%aa%d8%b1%d8%a7%d9%83%d9%85-%d8%a7%d9%84%d9%86%d9%81%d8%a7%d9%8a%d8%a7%d8%aa-%d9%8a%d9%81%d8%b1%d8%b6-%d8%ba%d8%b1%d8%a7%d9%85%d8%a7%d8%aa-%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%b9%d9%84%d9%89-%d8%b4-1862325.html",
        "source": "Hespress",
-       "published_at": "2026-12-27 21:54"
+       "published_at": "2026-12-28 02:00"
       },
       {
-       "title": "وزارة الثقافة ترفض الإقحام في الجدل حول حفلات مغني الراب \"طوطو\"",
-       "url": "https://www.hespress.com/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d8%a9-%d8%aa%d8%b1%d9%81%d8%b6-%d8%a7%d9%84%d8%a5%d9%82%d8%ad%d8%a7%d9%85-%d9%81%d9%8a-%d8%a7%d9%84%d8%ac%d8%af%d9%84-%d8%ad%d9%88-1862616.html",
+       "title": "ابتكار مغربي يرصد اعتلال الشبكية",
+       "url": "https://www.hespress.com/%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d9%8a%d8%b1%d8%b5%d8%af-%d8%a7%d8%b9%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d8%a8%d9%83%d9%8a%d8%a9-1862390.html",
        "source": "Hespress",
-       "published_at": "2026-12-27 21:42"
+       "published_at": "2026-12-28 01:19"
       },
       {
-       "title": "مبادرات تمهد لاحتفالات \"إيض يناير\"",
-       "url": "https://www.hespress.com/%d9%85%d8%a8%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%aa%d9%85%d9%87%d8%af-%d9%84%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84%d8%a7%d8%aa-%d8%a5%d9%8a%d8%b6-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-1862493.html",
+       "title": "\"بوليوود\" في اختبار جديد .. شاروخان بين سطوة النجومية وتحولات السينما",
+       "url": "https://www.hespress.com/%d8%a8%d9%88%d9%84%d9%8a%d9%88%d9%88%d8%af-%d9%81%d9%8a-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%ac%d8%af%d9%8a%d8%af-%d8%b4%d8%a7%d8%b1%d9%88%d8%ae%d8%a7%d9%86-%d8%a8%d9%8a%d9%86-%d8%b3%d8%b7-1862175.html",
        "source": "Hespress",
-       "published_at": "2026-12-27 21:36"
+       "published_at": "2026-12-28 01:00"
       },
       {
-       "title": "أجواء مشحونة داخل الكوكب المراكشي تنهي مهام المدرب يوسف السفري",
-       "url": "https://www.hespress.com/%d8%a3%d8%ac%d9%88%d8%a7%d8%a1-%d9%85%d8%b4%d8%ad%d9%88%d9%86%d8%a9-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d9%83%d9%88%d9%83%d8%a8-%d8%a7%d9%84%d9%85%d8%b1%d8%a7%d9%83%d8%b4%d9%8a-%d8%aa%d9%86%d9%87-1862625.html",
+       "title": "الدكيك مرشح لجائزة \"أفضل مدرب\"",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%af%d9%83%d9%8a%d9%83-%d9%85%d8%b1%d8%b4%d8%ad-%d9%84%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d8%a3%d9%81%d8%b6%d9%84-%d9%85%d8%af%d8%b1%d8%a8-1862457.html",
        "source": "Hespress",
-       "published_at": "2026-12-27 21:32"
+       "published_at": "2026-12-28 00:33"
       },
       {
-       "title": "\"قائمة الطلاب\" تحتفي برئاسة صربيا",
-       "url": "https://www.hespress.com/%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d8%b7%d9%84%d8%a7%d8%a8-%d8%aa%d8%ad%d8%aa%d9%81%d9%8a-%d8%a8%d8%b1%d8%a6%d8%a7%d8%b3%d8%a9-%d8%b5%d8%b1%d8%a8%d9%8a%d8%a7-1862584.html",
+       "title": "تقرير يكشف محدودية تجزئة الصفقات",
+       "url": "https://www.hespress.com/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d9%8a%d9%83%d8%b4%d9%81-%d9%85%d8%ad%d8%af%d9%88%d8%af%d9%8a%d8%a9-%d8%aa%d8%ac%d8%b2%d8%a6%d8%a9-%d8%a7%d9%84%d8%b5%d9%81%d9%82%d8%a7%d8%aa-1860057.html",
        "source": "Hespress",
-       "published_at": "2026-12-27 21:06"
+       "published_at": "2026-12-28 00:11"
       },
       {
-       "title": "تثمين \"طحالب مارتشيكا\" يوسع آفاق الاستثمار المغربي في الاقتصاد الأزرق",
-       "url": "https://www.hespress.com/%d8%aa%d8%ab%d9%85%d9%8a%d9%86-%d8%b7%d8%ad%d8%a7%d9%84%d8%a8-%d9%85%d8%a7%d8%b1%d8%aa%d8%b4%d9%8a%d9%83%d8%a7-%d9%8a%d9%88%d8%b3%d8%b9-%d8%a2%d9%81%d8%a7%d9%82-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa-1861904.html",
+       "title": "رئيس حزب التجمع الوطني للأحرار يتراجع عن حل اللجنة التحضيرية للمؤتمر",
+       "url": "https://www.hespress.com/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d8%aa%d8%ac%d9%85%d8%b9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%84%d8%a3%d8%ad%d8%b1%d8%a7%d8%b1-%d9%8a%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-1862674.html",
        "source": "Hespress",
-       "published_at": "2026-12-27 21:00"
+       "published_at": "2026-12-28 00:00"
       },
       {
-       "title": "كلاَمٌ عليلٌ",
-       "url": "https://www.hespress.com/%d9%83%d9%84%d8%a7%d9%8e%d9%85%d9%8c-%d8%b9%d9%84%d9%8a%d9%84%d9%8c-1862311.html",
+       "title": "منظمة تواكب شغيلة النسيج والألبسة",
+       "url": "https://www.hespress.com/%d9%85%d9%86%d8%b8%d9%85%d8%a9-%d8%aa%d9%88%d8%a7%d9%83%d8%a8-%d8%b4%d8%ba%d9%8a%d9%84%d8%a9-%d8%a7%d9%84%d9%86%d8%b3%d9%8a%d8%ac-%d9%88%d8%a7%d9%84%d8%a3%d9%84%d8%a8%d8%b3%d8%a9-1862629.html",
        "source": "Hespress",
-       "published_at": "2026-12-27 20:46"
+       "published_at": "2026-12-27 23:46"
       },
       {
-       "title": "أنشطة التجديف تتوقف في \"أبي رقراق\"",
-       "url": "https://www.hespress.com/%d8%a3%d9%86%d8%b4%d8%b7%d8%a9-%d8%a7%d9%84%d8%aa%d8%ac%d8%af%d9%8a%d9%81-%d8%aa%d8%aa%d9%88%d9%82%d9%81-%d9%81%d9%8a-%d8%a3%d8%a8%d9%8a-%d8%b1%d9%82%d8%b1%d8%a7%d9%82-1862596.html",
+       "title": "تعنيف كلاب يثير الغضب في المحمدية",
+       "url": "https://www.hespress.com/%d8%aa%d8%b9%d9%86%d9%8a%d9%81-%d9%83%d9%84%d8%a7%d8%a8-%d9%8a%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%ba%d8%b6%d8%a8-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%ad%d9%85%d8%af%d9%8a%d8%a9-1862399.html",
        "source": "Hespress",
-       "published_at": "2026-12-27 20:42"
+       "published_at": "2026-12-27 23:37"
       },
       {
-       "title": "تصنيف يمنح اللاعبين المغاربة تسهيلات إضافية للاحتراف في إنجلترا",
-       "url": "https://www.hespress.com/%d8%aa%d8%b5%d9%86%d9%8a%d9%81-%d9%8a%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%84%d8%a7%d8%b9%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%ba%d8%a7%d8%b1%d8%a8%d8%a9-%d8%aa%d8%b3%d9%87%d9%8a%d9%84%d8%a7%d8%aa-1862589.html",
+       "title": "السرعة والتكلفة وسهولة المعاملات .. مفاتيح الجاذبية في \"الدرهم الرقمي\"",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9-%d9%88%d8%a7%d9%84%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d9%88%d8%b3%d9%87%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%85%d9%84%d8%a7%d8%aa-%d9%85%d9%81%d8%a7-1862607.html",
        "source": "Hespress",
-       "published_at": "2026-12-27 20:35"
+       "published_at": "2026-12-27 23:30"
       },
       {
-       "title": "اتحاد طنجة يتعادل مع وداد تمارة",
-       "url": "https://www.hespress.com/%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%b7%d9%86%d8%ac%d8%a9-%d9%8a%d8%aa%d8%b9%d8%a7%d8%af%d9%84-%d9%85%d8%b9-%d9%88%d8%af%d8%a7%d8%af-%d8%aa%d9%85%d8%a7%d8%b1%d8%a9-1862572.html",
+       "title": "دبلوماسي إسباني يؤكد أهمية المغرب",
+       "url": "https://www.hespress.com/%d8%af%d8%a8%d9%84%d9%88%d9%85%d8%a7%d8%b3%d9%8a-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a-%d9%8a%d8%a4%d9%83%d8%af-%d8%a3%d9%87%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1862378.html",
        "source": "Hespress",
-       "published_at": "2026-12-27 20:09"
+       "published_at": "2026-12-27 23:24"
+      },
+      {
+       "title": "نتائج وترتيب القسم الأول لكرة القدم",
+       "url": "https://www.hespress.com/%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d9%88%d8%aa%d8%b1%d8%aa%d9%8a%d8%a8-%d8%a7%d9%84%d9%82%d8%b3%d9%85-%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d9%84%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d9%85-1862662.html",
+       "source": "Hespress",
+       "published_at": "2026-12-27 23:10"
+      },
+      {
+       "title": "بحث يتعقب المياه الجوفية في \"سايس\"",
+       "url": "https://www.hespress.com/%d8%a8%d8%ad%d8%ab-%d9%8a%d8%aa%d8%b9%d9%82%d8%a8-%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%87-%d8%a7%d9%84%d8%ac%d9%88%d9%81%d9%8a%d8%a9-%d9%81%d9%8a-%d8%b3%d8%a7%d9%8a%d8%b3-1862613.html",
+       "source": "Hespress",
+       "published_at": "2026-12-27 23:07"
       },
       {
        "title": "Espagne : le vivre-ensemble à l’épreuve des discours anti-marocains",
@@ -374,30 +369,25 @@
    "note": null,
    "clusters": [
     {
-     "label": "Betalen",
+     "label": "",
      "articles": [
       {
-       "title": "Vrouw zegt op eerste werkdag dat ze zwanger is en wordt dag later weggestuurd: werkgever moet ruim 16.000 euro betalen",
-       "url": "https://www.telegraaf.nl/financieel/geld/vrouw-zegt-op-eerste-werkdag-dat-ze-zwanger-is-en-wordt-dag-later-weggestuurd-werkgever-moet-ruim-16.000-euro-betalen/166774791.html",
-       "source": "de Telegraaf",
-       "published_at": "2026-12-27 19:30"
+       "title": "Hoogleraar stevent af op forse winst bij Servische presidentsverkiezingen",
+       "url": "https://www.nu.nl/buitenland/6421132/hoogleraar-stevent-af-op-forse-winst-bij-servische-presidentsverkiezingen.html",
+       "source": "NU.nl",
+       "published_at": "2026-12-27 23:42"
       },
-      {
-       "title": "Energie wordt peperduur in 2027: zoveel ga je extra betalen",
-       "url": "https://www.telegraaf.nl/financieel/geld/energie-wordt-peperduur-in-2027-zoveel-ga-je-extra-betalen/166715435.html",
-       "source": "de Telegraaf",
-       "published_at": "2026-12-27 13:50"
-      }
-     ]
-    },
-    {
-     "label": "More headlines",
-     "articles": [
       {
        "title": "Herbeleef de Premier League | Manchester United grijpt zege en staat boven degradatiestreep, Arsenal geeft voorsprong verrassend uit handen",
        "url": "https://www.telegraaf.nl/sport/voetbal/herbeleef-de-premier-league-manchester-united-grijpt-zege-en-staat-boven-degradatiestreep-arsenal-geeft-voorsprong-verrassend-uit-handen/166738115.html",
        "source": "de Telegraaf",
        "published_at": "2026-12-27 21:00"
+      },
+      {
+       "title": "Vrouw zegt op eerste werkdag dat ze zwanger is en wordt dag later weggestuurd: werkgever moet ruim 16.000 euro betalen",
+       "url": "https://www.telegraaf.nl/financieel/geld/vrouw-zegt-op-eerste-werkdag-dat-ze-zwanger-is-en-wordt-dag-later-weggestuurd-werkgever-moet-ruim-16.000-euro-betalen/166774791.html",
+       "source": "de Telegraaf",
+       "published_at": "2026-12-27 19:30"
       },
       {
        "title": "Annemarie van Gaal: keuze uit 30 basisverzekeringen drijft zorgpremie op",
@@ -420,6 +410,12 @@
      "label": "Hezbollah · Funeral",
      "articles": [
       {
+       "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-28 00:00"
+      },
+      {
        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
        "source": "BBC World",
@@ -430,52 +426,23 @@
        "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
        "source": "BBC World",
        "published_at": "2026-12-27 16:40"
-      },
-      {
-       "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-27 16:17"
-      },
-      {
-       "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-27 15:00"
       }
      ]
     },
     {
-     "label": "Killed",
+     "label": "Israeli",
      "articles": [
       {
-       "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+       "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-27 15:06"
+       "published_at": "2026-12-27 22:41"
       },
       {
-       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-       "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+       "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
        "source": "BBC World",
-       "published_at": "2026-12-27 12:01"
-      }
-     ]
-    },
-    {
-     "label": "Their · Gaza",
-     "articles": [
-      {
-       "title": "Gaza’s displaced children share their wishes for 2027",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-27 16:31"
-      },
-      {
-       "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-       "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-27 14:54"
+       "published_at": "2026-12-27 09:13"
       }
      ]
     },
@@ -483,22 +450,22 @@
      "label": "More headlines",
      "articles": [
       {
+       "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+       "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-28 01:52"
+      },
+      {
        "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
        "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
        "source": "Al Jazeera",
        "published_at": "2026-12-27 20:37"
       },
       {
-       "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-       "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-27 17:54"
-      },
-      {
-       "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+       "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
        "source": "BBC World",
-       "published_at": "2026-12-27 09:13"
+       "published_at": "2026-12-27 12:01"
       },
       {
        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -509,7 +476,7 @@
      ]
     }
    ],
-   "count": 12
+   "count": 9
   },
   {
    "key": "ukraine",
@@ -518,8 +485,14 @@
    "note": null,
    "clusters": [
     {
-     "label": "Russian · Kill",
+     "label": "Russian · Ukrainian",
      "articles": [
+      {
+       "title": "Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk",
+       "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-28 00:00"
+      },
       {
        "title": "Finland confirms it shot down Russian Kh-101 cruise missile",
        "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/",
@@ -539,12 +512,6 @@
        "published_at": "2026-12-27 16:34"
       },
       {
-       "title": "Russian attacks kill at least 13 across Ukraine",
-       "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-27 16:30"
-      },
-      {
        "title": "Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26",
        "url": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/",
        "source": "Kyiv Independent",
@@ -553,7 +520,7 @@
      ]
     },
     {
-     "label": "Ukraine · Attacks",
+     "label": "Ukraine · Russia",
      "articles": [
       {
        "title": "Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1",
@@ -578,11 +545,17 @@
        "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/",
        "source": "Kyiv Independent",
        "published_at": "2026-12-27 09:42"
+      },
+      {
+       "title": "General Staff: Russia has lost 1,707,751 troops in Ukraine since Feb. 24, 2022",
+       "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-707-751-troops-in-ukraine-since-feb-24-2022/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-27 07:31"
       }
      ]
     },
     {
-     "label": "Putin",
+     "label": "More headlines",
      "articles": [
       {
        "title": "Slovak government plane lands in Moscow amid reports of unannounced Fico-Putin meeting",
@@ -591,21 +564,10 @@
        "published_at": "2026-12-27 18:45"
       },
       {
-       "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-       "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-27 17:00"
-      }
-     ]
-    },
-    {
-     "label": "More headlines",
-     "articles": [
-      {
-       "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-27 16:36"
+       "title": "Media investigation identifies over 300,000 Russian soldiers killed in Ukraine",
+       "url": "https://kyivindependent.com/media-investigation-identifies-over-300-000-russian-soldiers-killed-in-ukraine/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-27 05:19"
       }
      ]
     }
