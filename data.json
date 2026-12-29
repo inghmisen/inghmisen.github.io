@@ -1,8 +1,8 @@
 {
  "date": "Tuesday 29 December 2026",
- "generated_at": "12:10 UTC",
- "error": "All feeds failed for UTwente (UToday): UToday (HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:utoday.nl&hl=nl&gl=NL&ceid=NL:nl&scoring=n)",
- "total_stories": 59,
+ "generated_at": "20:19 UTC",
+ "error": null,
+ "total_stories": 66,
  "fx": {
   "pair": "EUR/MAD",
   "rate": 10.979,
@@ -16,25 +16,65 @@
    "note": null,
    "clusters": [
     {
-     "label": "Claude · Your",
+     "label": "Claude",
      "articles": [
+      {
+       "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+       "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+       "source": "Hacker News",
+       "published_at": "2026-12-29 15:18"
+      },
+      {
+       "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+       "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+       "source": "Hacker News",
+       "published_at": "2026-12-29 14:26"
+      },
+      {
+       "title": "Claude’s office suite is a logical step toward workplace slopification",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+       "source": "Verge AI",
+       "published_at": "2026-12-29 13:00"
+      },
       {
        "title": "Anthropic removes Claude feature that silently scanned your devices",
        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
        "source": "Verge AI",
        "published_at": "2026-12-29 11:11"
+      }
+     ]
+    },
+    {
+     "label": "Model",
+     "articles": [
+      {
+       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+       "url": "https://github.com/simeronAI/marlin",
+       "source": "Hacker News",
+       "published_at": "2026-12-29 15:45"
       },
       {
-       "title": "Removing a fraud prevention test from Claude",
-       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+       "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+       "url": "https://kantiai.com/",
        "source": "Hacker News",
-       "published_at": "2026-12-29 01:18"
+       "published_at": "2026-12-29 14:34"
+      }
+     ]
+    },
+    {
+     "label": "Playstation",
+     "articles": [
+      {
+       "title": "PlayStation has been training AI on your personal data for months",
+       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+       "source": "Verge AI",
+       "published_at": "2026-12-29 13:57"
       },
       {
-       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-       "url": "https://github.com/LayoutXML/Umber-Finch-check",
+       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
        "source": "Hacker News",
-       "published_at": "2026-12-28 20:36"
+       "published_at": "2026-12-29 11:37"
       }
      ]
     },
@@ -42,13 +82,13 @@
      "label": "Flash",
      "articles": [
       {
-       "title": "inclusionAI/Ling-3.3-flash · 556 ♥",
+       "title": "inclusionAI/Ling-3.3-flash · 568 ♥",
        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
        "source": "HF new models",
        "published_at": "2026-12-24 06:30"
       },
       {
-       "title": "tencent/Hy4.1-flash · 551 ♥",
+       "title": "tencent/Hy4.1-flash · 646 ♥",
        "url": "https://huggingface.co/tencent/Hy4.1-flash",
        "source": "HF new models",
        "published_at": "2026-12-22 12:27"
@@ -59,28 +99,22 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "OpenRouter for Uncensored Models",
-       "url": "https://openuncensored.com",
+       "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+       "url": "https://osano.ai/words/anthropic-is-evil",
        "source": "Hacker News",
-       "published_at": "2026-12-29 01:30"
+       "published_at": "2026-12-29 18:35"
       },
       {
-       "title": "Inference Cooperative",
-       "url": "https://inference.coop/",
+       "title": "Building language models from scratch [video]",
+       "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
        "source": "Hacker News",
-       "published_at": "2026-12-29 00:18"
+       "published_at": "2026-12-29 16:30"
       },
       {
-       "title": "Time to DeClaude",
-       "url": "https://de-claude.net/",
+       "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+       "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
        "source": "Hacker News",
-       "published_at": "2026-12-28 20:36"
-      },
-      {
-       "title": "The Mind of a DeepSeek Engineer",
-       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-       "source": "Hacker News",
-       "published_at": "2026-12-28 19:51"
+       "published_at": "2026-12-29 15:20"
       },
       {
        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -89,49 +123,25 @@
        "published_at": "2026-12-28 15:13"
       },
       {
-       "title": "I’m ready to hand my inbox over to AI",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-       "source": "Verge AI",
-       "published_at": "2026-12-28 13:00"
-      },
-      {
-       "title": "The year AI broke our faith in the written world",
-       "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-       "source": "Verge AI",
-       "published_at": "2026-12-28 12:30"
-      },
-      {
-       "title": "The AI race to where?",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-       "source": "Verge AI",
-       "published_at": "2026-12-28 12:00"
-      },
-      {
-       "title": "Lockfree Programming: A Mental Model",
-       "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-       "source": "Hacker News",
-       "published_at": "2026-12-27 02:22"
-      },
-      {
-       "title": "FermionResearch/Neutrino-2 · 765 ♥",
+       "title": "FermionResearch/Neutrino-2 · 952 ♥",
        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
        "source": "HF new models",
        "published_at": "2026-12-23 13:48"
       },
       {
-       "title": "TelegramMessenger/TinyASR · 1389 ♥",
+       "title": "TelegramMessenger/TinyASR · 1773 ♥",
        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
        "source": "HF new models",
        "published_at": "2026-12-17 03:48"
       },
       {
-       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview · 3118 ♥",
+       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview · 3145 ♥",
        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
        "source": "HF new models",
        "published_at": "2026-12-16 13:29"
       },
       {
-       "title": "neuphonic/neutts-mini-1 · 668 ♥",
+       "title": "neuphonic/neutts-mini-1 · 716 ♥",
        "url": "https://huggingface.co/neuphonic/neutts-mini-1",
        "source": "HF new models",
        "published_at": "2026-12-15 14:57"
@@ -145,9 +155,80 @@
    "key": "utoday",
    "title": "UTwente (UToday)",
    "icon": "📍",
-   "note": "Feeds unreachable right now.",
-   "clusters": [],
-   "count": 0
+   "note": null,
+   "clusters": [
+    {
+     "label": "Geen",
+     "articles": [
+      {
+       "title": "‘Ik ben trots, maar je hoort geen Bas-Borsje-ego-verhaal’",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2hEMTdob1hyZmJQNlRFTlpETHAwQUN5cmx6clVpRWFTN1JGVVVLUEc5YVBMbDgxV0dnUUU1TW0zNlBXdzM5MmZKZHUyODg4dFdjbGNvcTcxaHY2UmJ3Z2FHWVJnZ0thSW0weUF5ejhGc1FKQks0VDFKWTBLeXV0c3BlMVlxQVVxUThldFNGaTB0b1h0WUVlT0p3?oc=5",
+       "source": "UToday",
+       "published_at": "2026-12-11 08:00"
+      },
+      {
+       "title": "Twente loopt achter als techregio? ‘Ik maak me geen zorgen’",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWt6anZsMWV4RWhkU1NQdXRndFJzVkR2bWROaWJhUjhxZ1N2Y1E1b1VxZnN3U2xiSnd3RGdXMFF6NWozQkNqeWtKZHloNGtfbHhuMGk3anNyWm93VWdESVNYNHNrcjBpNWlmeTVZTWdwcTUtbzhkcVdMNFFaekpQSlg0c3VyNVdVVC1FT3BpSm45ZG8?oc=5",
+       "source": "UToday",
+       "published_at": "2026-12-01 08:00"
+      }
+     ]
+    },
+    {
+     "label": "More headlines",
+     "articles": [
+      {
+       "title": "News",
+       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5DZjZmWEpidW1jRkVsZXoyMDc0R05HT1Rqd1dSVk5OTFUyWXowWFg0YVkxUDlQX1k5WHVGWlAwVQ?oc=5",
+       "source": "UToday",
+       "published_at": "2026-12-18 11:35"
+      },
+      {
+       "title": "De U-Today Eindejaarsquiz 2026",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wWFl0aUg3X1hSSzZXLWdmak02SjFZOW9tMjRrMVB3U2lWSFRwZkNQT3ZMY3RzaVJkdjFsYi1WQWkwb1BialVwTVFQM2NfX2VDX3hueDc2ZVVZaUdueDVaYXg5TmtJYXhxTklDNm1uaEdoMXl1VVA0cU53?oc=5",
+       "source": "UToday",
+       "published_at": "2026-12-14 07:30"
+      },
+      {
+       "title": "A vehicle that can fly and drive, UT alumnus helps develop it",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02VUNfb2RQU1FGSmxMd3NjWXE5dzhkRzV5NjFOUkllcHQ1VE50UkJpV3N4YzAtZ0s2cFhDY3VBeDV5ZWVxdkxB?oc=5",
+       "source": "UToday",
+       "published_at": "2026-12-01 08:00"
+      },
+      {
+       "title": "Racistische incidenten in de Spiegel",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tUmplTXlnLWZRY0FkTHJXYlJiYkdUNEl4bHBEclJYRW05cGg2VERZdERGWnlscVVyU0J1VTdCMDZkb2FJaVBvcDhEWHM4cTdZT2NTaDJaTDRxSXVqUWJYbzhpSDRNQ0hieDZsOVlxXzRyQW44ekFLTw?oc=5",
+       "source": "UToday",
+       "published_at": "2026-11-27 08:00"
+      },
+      {
+       "title": "Anne Olde Loohuis nu definitief directeur Strategie & Beleid",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNajJVYmx4a2p3d0dPeHhVakhETGF3eTJhek9BSjdENWdOLXdoV183bVZXekpYdmgtamRnZjBTSzFlRXFfU3p3ZVgwN0JZaklHNlRBajZ3S1BfWWFXRVZDU0tuMTBZMmw2aUU2dVZ1TE9LOWdGMnk4MGhxSzlYb3pJS3poMjN5dlBaUHV1WEx6aFJCVmVuRFE?oc=5",
+       "source": "UToday",
+       "published_at": "2026-11-18 08:00"
+      },
+      {
+       "title": "UT’ers kunnen overstap maken naar Linux",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ycXJNb0xiZ0V2UW9OeGw2eVpWUW9kSXZRUV92azBOVzFNTkRkYTVrQktRLUlVOGNBcjBQTHVjSmlWbnh5OEtya0JTcEhnYkk2d1kzYjI3ZldMb21PMmFUQ2RUYUxnbkFOaEFMUEM2R2dyVDNxUGhvT040OA?oc=5",
+       "source": "UToday",
+       "published_at": "2026-11-17 08:00"
+      },
+      {
+       "title": "UT en Navitas starten schakeljaar voor Beethoven-student",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWtySzlYVXBBQUhHeEd2NUdMbzBHSVl0YmJFaEpHTkM3V0lEUHlXdEoyeWJnbFJ4RGowTWRyRmR3OFNhVDZRd2J4dEVjNUh5VVFfOUxfYk1jRlBjU25jY19LcU5aR3FMdzBaYzQ0Q3dsTy1ITlRoQ3d4YkJyTm9XMHl4RFRDVWJzODdpTmFMQjZZSXM?oc=5",
+       "source": "UToday",
+       "published_at": "2026-10-22 07:00"
+      },
+      {
+       "title": "Kunstwerk Information Plaza blijft tot het laatst omstreden",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSGhmaXhvZTUyZWppUFpXeUVLM2xMMWdUSXZTaTBtYVR6T3R6MVhOVV8yc2lWLXZkcWQyMTBwYVUtcXdHQWI1WFNZSmpMQ0QzV0JJaDJsQUNuckxDdXkzSDdialdnZHMwa2wtOUxYckJnNzVnVWhKOVVpZHlUTGtQclpQcUZjSUoydEs4WUk1cWNfb2FPdmNta3N1ZWpXd2Rj?oc=5",
+       "source": "UToday",
+       "published_at": "2026-10-19 07:00"
+      }
+     ]
+    }
+   ],
+   "count": 10
   },
   {
    "key": "morocco",
@@ -156,36 +237,70 @@
    "note": null,
    "clusters": [
     {
-     "label": "السكن",
+     "label": "مليون",
      "articles": [
       {
-       "title": "الدار البيضاء تعبئ 20 ألف شقة لمحاربة السكن غير اللائق في 36 شهرا",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-%d8%aa%d8%b9%d8%a8%d8%a6-20-%d8%a3%d9%84%d9%81-%d8%b4%d9%82%d8%a9-%d9%84%d9%85%d8%ad%d8%a7%d8%b1%d8%a8%d8%a9-%d8%a7%d9%84-1863383.html",
+       "title": "تحديث كاميرات مراقبة ترامواي الدار البيضاء يكلف زهاء 38 مليون درهم",
+       "url": "https://www.hespress.com/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%82%d8%a8%d8%a9-%d8%aa%d8%b1%d8%a7%d9%85%d9%88%d8%a7%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84-1863545.html",
        "source": "Hespress",
-       "published_at": "2026-12-29 12:00"
+       "published_at": "2026-12-29 20:00"
       },
       {
-       "title": "السكنفل: الخمر حرام طوال السنة .. و\"أربعينية رمضان\" بلا سند شرعي",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%b3%d9%83%d9%86%d9%81%d9%84-%d8%a7%d9%84%d8%ae%d9%85%d8%b1-%d8%ad%d8%b1%d8%a7%d9%85-%d8%b7%d9%88%d8%a7%d9%84-%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d9%88%d8%a3%d8%b1%d8%a8%d8%b9%d9%8a-1863371.html",
+       "title": "المغرب يستورد 96 ألف طن من \"البال\" بقيمة 114 مليون دولار في 2025",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b3%d8%aa%d9%88%d8%b1%d8%af-96-%d8%a3%d9%84%d9%81-%d8%b7%d9%86-%d9%85%d9%86-%d8%a7%d9%84%d8%a8%d8%a7%d9%84-%d8%a8%d9%82%d9%8a%d9%85%d8%a9-114-%d9%85-1863636.html",
        "source": "Hespress",
-       "published_at": "2026-12-29 11:00"
+       "published_at": "2026-12-29 18:00"
       }
      ]
     },
     {
-     "label": "Parlement · Pjd",
+     "label": "الانتخابية",
      "articles": [
       {
-       "title": "Le PJD dément que Fatima Ouchay ait tenu des propos injurieux au Parlement",
-       "url": "https://telquel.ma/instant-t/2026/12/29/le-pjd-dement-que-fatima-ouchay-ait-tenu-des-propos-injurieux-au-parlement_2025154/",
-       "source": "TelQuel",
-       "published_at": "2026-12-29 11:19"
+       "title": "سجال حول المحاضر الانتخابية",
+       "url": "https://www.hespress.com/%d8%b3%d8%ac%d8%a7%d9%84-%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%b6%d8%b1-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d9%8a%d8%a9-1863700.html",
+       "source": "Hespress",
+       "published_at": "2026-12-29 19:53"
       },
       {
-       "title": "ElGrandeToto au cœur d’un bras de fer entre le PJD et le PAM au Parlement",
-       "url": "https://telquel.ma/instant-t/2026/12/29/elgrandetoto-au-coeur-dun-bras-de-fer-entre-le-pjd-et-le-pam-au-parlement_2025132/",
+       "title": "\"شماعة محاضر الانتخابات\" تشد الحبل بين وزير الداخلية وفريق العدالة والتنمية",
+       "url": "https://www.hespress.com/%d8%b4%d9%85%d8%a7%d8%b9%d8%a9-%d9%85%d8%ad%d8%a7%d8%b6%d8%b1-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%aa%d8%b4%d8%af-%d8%a7%d9%84%d8%ad%d8%a8%d9%84-%d8%a8%d9%8a%d9%86-1863692.html",
+       "source": "Hespress",
+       "published_at": "2026-12-29 19:05"
+      }
+     ]
+    },
+    {
+     "label": "Parlement",
+     "articles": [
+      {
+       "title": "Mariage des mineures, chèques sans provision... ce qu’il faut retenir du passage de Ouahbi au Parlement",
+       "url": "https://telquel.ma/instant-t/2026/12/29/mariage-des-mineures-cheques-sans-provision-ce-quil-faut-retenir-du-passage-de-ouahbi-au-parlement_2025257/",
        "source": "TelQuel",
-       "published_at": "2026-12-29 11:00"
+       "published_at": "2026-12-29 16:15"
+      },
+      {
+       "title": "Bouanou VS Bensaid : la polémique autour d'ElGrandeToto s'invite au Parlement",
+       "url": "https://telquel.ma/2026/12/29/bouanou-vs-bensaid-la-polemique-autour-delgrandetoto-sinvite-au-parlement_2025242",
+       "source": "TelQuel",
+       "published_at": "2026-12-29 14:14"
+      }
+     ]
+    },
+    {
+     "label": "Toujours",
+     "articles": [
+      {
+       "title": "Cuba : réunion du Conseil de sécurité de l'ONU, l'île toujours sous la menace américaine",
+       "url": "https://telquel.ma/instant-t/2026/12/29/cuba-reunion-du-conseil-de-securite-de-lonu-lile-toujours-sous-la-menace-americaine_2025263/",
+       "source": "TelQuel",
+       "published_at": "2026-12-29 15:42"
+      },
+      {
+       "title": "Préscolaire : 500 dirhams de hausse, mais le statut des éducateurs toujours en suspens",
+       "url": "https://telquel.ma/instant-t/2026/12/29/prescolaire-500-dirhams-de-hausse-mais-le-statut-des-educateurs-toujours-en-suspens_2025234/",
+       "source": "TelQuel",
+       "published_at": "2026-12-29 15:10"
       }
      ]
     },
@@ -193,88 +308,64 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "توقيف محرض ضد المغاربيين بإسبانيا",
-       "url": "https://www.hespress.com/%d8%aa%d9%88%d9%82%d9%8a%d9%81-%d9%85%d8%ad%d8%b1%d8%b6-%d8%b6%d8%af-%d8%a7%d9%84%d9%85%d8%ba%d8%a7%d8%b1%d8%a8%d9%8a%d9%8a%d9%86-%d8%a8%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a7-1863401.html",
+       "title": "عجز يهدد عيد الأضحى 2027",
+       "url": "https://www.hespress.com/%d8%b9%d8%ac%d8%b2-%d9%8a%d9%87%d8%af%d8%af-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%a3%d8%b6%d8%ad%d9%89-2027-1863706.html",
        "source": "Hespress",
-       "published_at": "2026-12-29 12:01"
+       "published_at": "2026-12-29 20:07"
       },
       {
-       "title": "[Tribune] Mondial 2030 : qui protège les ouvriers des chantiers ?",
-       "url": "https://telquel.ma/2026/12/29/tribune-mondial-2030-qui-protege-les-ouvriers-des-chantiers_2025148",
-       "source": "TelQuel",
-       "published_at": "2026-12-29 12:00"
-      },
-      {
-       "title": "قرار أضحية العيد بيد أمير المؤمنين",
-       "url": "https://www.hespress.com/%d9%82%d8%b1%d8%a7%d8%b1-%d8%a3%d8%b6%d8%ad%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d9%8a%d8%af-%d8%a8%d9%8a%d8%af-%d8%a3%d9%85%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%a4%d9%85%d9%86%d9%8a%d9%86-1863412.html",
+       "title": "روبيو.. مهندس سياسة واشنطن تجاه كوبا",
+       "url": "https://www.hespress.com/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d9%85%d8%a7%d8%b1%d9%83%d9%88-%d8%b1%d9%88%d8%a8%d9%8a%d9%88-%d8%a3%d8%ad%d8%af-%d8%a3%d8%a8%d8%b1%d8%b2-%d9%85%d9%87%d9%86-1863553.html",
        "source": "Hespress",
-       "published_at": "2026-12-29 11:55"
+       "published_at": "2026-12-29 19:30"
       },
       {
-       "title": "فالنسيا يفتتح الميركاتو الشتوي بأخوماش",
-       "url": "https://www.hespress.com/%d9%81%d8%a7%d9%84%d9%86%d8%b3%d9%8a%d8%a7-%d9%8a%d9%81%d8%aa%d8%aa%d8%ad-%d8%a7%d9%84%d9%85%d9%8a%d8%b1%d9%83%d8%a7%d8%aa%d9%88-%d8%a7%d9%84%d8%b4%d8%aa%d9%88%d9%8a-%d8%a8%d8%a3%d8%ae%d9%88%d9%85-1863393.html",
+       "title": "محكمة لاهاي تنتصر لطالب لجوء مغربي",
+       "url": "https://www.hespress.com/%d9%85%d8%ad%d9%83%d9%85%d8%a9-%d9%84%d8%a7%d9%87%d8%a7%d9%8a-%d8%aa%d9%86%d8%aa%d8%b5%d8%b1-%d9%84%d8%b7%d8%a7%d9%84%d8%a8-%d9%84%d8%ac%d9%88%d8%a1-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-1863431.html",
        "source": "Hespress",
-       "published_at": "2026-12-29 11:34"
+       "published_at": "2026-12-29 19:07"
       },
       {
-       "title": "Le PPS condamne “l’agression militaire américaine contre Cuba”",
-       "url": "https://telquel.ma/instant-t/2026/12/29/le-pps-condamne-lagression-militaire-americaine-contre-cuba_2025168/",
-       "source": "TelQuel",
-       "published_at": "2026-12-29 11:31"
-      },
-      {
-       "title": "التحول الطاقي يختبر التشغيل بالمغرب",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d9%8a-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%a7%d9%84%d8%aa%d8%b4%d8%ba%d9%8a%d9%84-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1863373.html",
+       "title": "الحسيني يرصد حصيلة 2026.. حروب واضطرابات دولية وتعزيز لموقع المغرب",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%ad%d8%b3%d9%8a%d9%86%d9%8a-%d9%8a%d8%b1%d8%b5%d8%af-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-2026-%d8%ad%d8%b1%d9%88%d8%a8-%d9%88%d8%a7%d8%b6%d8%b7%d8%b1%d8%a7%d8%a8%d8%a7%d8%aa-%d8%af%d9%88-1863444.html",
        "source": "Hespress",
-       "published_at": "2026-12-29 11:15"
+       "published_at": "2026-12-29 19:00"
       },
       {
-       "title": "Sebta : le Maroc renforce son dispositif sécuritaire à l’approche du Nouvel An",
-       "url": "https://telquel.ma/instant-t/2026/12/29/sebta-le-maroc-renforce-son-dispositif-securitaire-a-lapproche-du-nouvel-an_2025143/",
-       "source": "TelQuel",
-       "published_at": "2026-12-29 10:53"
-      },
-      {
-       "title": "La Syrie “pas près” d'envisager une normalisation avec Israël",
-       "url": "https://telquel.ma/instant-t/2026/12/29/la-syrie-pas-pres-denvisager-une-normalisation-avec-israel_2025130/",
-       "source": "TelQuel",
-       "published_at": "2026-12-29 10:47"
-      },
-      {
-       "title": "Chambre des conseillers : ce qui va changer lors du renouvellement de 2027",
-       "url": "https://telquel.ma/instant-t/2026/12/29/chambre-des-conseillers-ce-qui-va-changer-lors-du-renouvellement-de-2027_2025147/",
-       "source": "TelQuel",
-       "published_at": "2026-12-29 10:43"
-      },
-      {
-       "title": "جدل ترحيل سوق الجملة بسلا",
-       "url": "https://www.hespress.com/%d8%ac%d8%af%d9%84-%d8%aa%d8%b1%d8%ad%d9%8a%d9%84-%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%ac%d9%85%d9%84%d8%a9-%d8%a8%d8%b3%d9%84%d8%a7-1863384.html",
+       "title": "أبعاد استراتيجية | حصاد سنة 2026",
+       "url": "https://www.hespress.com/%d8%a3%d8%a8%d8%b9%d8%a7%d8%af-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%ad%d8%b5%d8%a7%d8%af-%d8%b3%d9%86%d8%a9-2026-1863654.html",
        "source": "Hespress",
-       "published_at": "2026-12-29 10:43"
+       "published_at": "2026-12-29 19:00"
       },
       {
-       "title": "واشنطن تحذر من اضطرابات في كوبا",
-       "url": "https://www.hespress.com/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d8%ad%d8%b0%d8%b1-%d9%85%d9%86-%d8%a7%d8%b6%d8%b7%d8%b1%d8%a7%d8%a8%d8%a7%d8%aa-%d9%81%d9%8a-%d9%83%d9%88%d8%a8%d8%a7-1863340.html",
+       "title": "كواليس تألق ياسر الزابيري في \"الليغا",
+       "url": "https://www.hespress.com/%d9%83%d9%88%d8%a7%d9%84%d9%8a%d8%b3-%d8%aa%d8%a3%d9%84%d9%82-%d9%8a%d8%a7%d8%b3%d8%b1-%d8%a7%d9%84%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d9%84%d9%8a%d8%ba%d8%a7-1863417.html",
        "source": "Hespress",
-       "published_at": "2026-12-29 10:35"
+       "published_at": "2026-12-29 18:27"
       },
       {
-       "title": "Achraf Hakimi élu meilleur défenseur de l’année aux Globe Soccer Awards",
-       "url": "https://telquel.ma/instant-t/2026/12/29/achraf-hakimi-elu-meilleur-defenseur-de-lannee-aux-globe-soccer-awards_2025127/",
-       "source": "TelQuel",
-       "published_at": "2026-12-29 10:30"
+       "title": "\"نادي الفنانين\" يدافع عن كرامة جنات",
+       "url": "https://www.hespress.com/%d9%86%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d9%81%d9%86%d8%a7%d9%86%d9%8a%d9%86-%d9%8a%d8%af%d8%a7%d9%81%d8%b9-%d8%b9%d9%86-%d9%83%d8%b1%d8%a7%d9%85%d8%a9-%d8%ac%d9%86%d8%a7%d8%aa-1863646.html",
+       "source": "Hespress",
+       "published_at": "2026-12-29 18:03"
       },
       {
-       "title": "Agriculture : des barrages remplis, mais une campagne céréalière à rattraper",
-       "url": "https://telquel.ma/instant-t/2026/12/29/agriculture-des-barrages-remplis-mais-une-campagne-cerealiere-a-rattraper_2025123/",
-       "source": "TelQuel",
-       "published_at": "2026-12-29 10:27"
+       "title": "الدار البيضاء تتأخر في التصنيف الرياضي",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-%d8%aa%d8%aa%d8%a3%d8%ae%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d8%aa%d8%b5%d9%86%d9%8a%d9%81-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-1863435.html",
+       "source": "Hespress",
+       "published_at": "2026-12-29 17:31"
       },
       {
-       "title": "Ksour et kasbahs privés : Mohamed Mehdi Bensaid évoque des freins à l’investissement",
-       "url": "https://telquel.ma/instant-t/2026/12/29/ksour-et-kasbahs-prives-mohamed-mehdi-bensaid-evoque-des-freins-a-linvestissement_2025121/",
+       "title": "“Le public marocain n’intéresse pas Nabil Ayouch” : Loubna Abidar répond à Fatima Ouchay",
+       "url": "https://telquel.ma/instant-t/2026/12/29/le-public-marocain-ninteresse-pas-nabil-ayouch-loubna-abidar-repond-a-fatima-ouchay_2025270/",
        "source": "TelQuel",
-       "published_at": "2026-12-29 10:16"
+       "published_at": "2026-12-29 17:07"
+      },
+      {
+       "title": "Défense : le Maroc veut revoir les règles du jeu pour attirer les industriels étrangers",
+       "url": "https://telquel.ma/2026/12/29/defense-le-maroc-veut-revoir-les-regles-du-jeu-pour-attirer-les-industriels-etrangers_2024772",
+       "source": "TelQuel",
+       "published_at": "2026-12-29 14:50"
       }
      ]
     }
@@ -288,41 +379,24 @@
    "note": null,
    "clusters": [
     {
-     "label": "Transfer · Ajax",
+     "label": "",
      "articles": [
       {
-       "title": "Ajax-transfer Tahirovic onderdeel Zweeds fraudeonderzoek naar zaakwaarnemers",
-       "url": "https://www.nu.nl/voetbal/6421242/ajax-transfer-tahirovic-onderdeel-zweeds-fraudeonderzoek-naar-zaakwaarnemers.html",
-       "source": "NU.nl",
-       "published_at": "2026-12-29 11:08"
+       "title": "LIVE Premier League | Brighton naast Tottenham, Donnarumma is na blunders basisplaats kwijt bij Manchester City",
+       "url": "https://www.telegraaf.nl/sport/voetbal/live-premier-league-brighton-naast-tottenham-donnarumma-is-na-blunders-basisplaats-kwijt-bij-manchester-city/166841701.html",
+       "source": "de Telegraaf",
+       "published_at": "2026-12-29 20:04"
       },
       {
-       "title": "Zweden in de ban van grootschalig fraudeonderzoek: ook Ajax-transfer ligt onder de loep",
-       "url": "https://www.telegraaf.nl/sport/voetbal/zweden-in-de-ban-van-grootschalig-fraudeonderzoek-ook-ajax-transfer-ligt-onder-de-loep/166837139.html",
-       "source": "de Telegraaf",
-       "published_at": "2026-12-29 10:37"
-      }
-     ]
-    },
-    {
-     "label": "More headlines",
-     "articles": [
-      {
-       "title": "Gemeenten kunnen uitkeringen niet uitbetalen door cyberincident bij BNG Bank",
-       "url": "https://www.nu.nl/economie/6421238/gemeenten-kunnen-uitkeringen-niet-uitbetalen-door-cyberincident-bij-bng-bank.html",
+       "title": "Zorgen over vaste lasten en leefgeld door betalingsproblemen bij gemeenten",
+       "url": "https://www.nu.nl/economie/6421280/zorgen-over-vaste-lasten-en-leefgeld-door-betalingsproblemen-bij-gemeenten.html",
        "source": "NU.nl",
-       "published_at": "2026-12-29 10:36"
-      },
-      {
-       "title": "Pikante fotoshoot met Japans gemeenteraadslid gaat viraal: ‘Wil jongeren bereiken’",
-       "url": "https://www.telegraaf.nl/video/pikante-fotoshoot-met-japans-gemeenteraadslid-gaat-viraal-wil-jongeren-bereiken/166831691.html",
-       "source": "de Telegraaf",
-       "published_at": "2026-12-29 08:49"
+       "published_at": "2026-12-29 15:40"
       }
      ]
     }
    ],
-   "count": 4
+   "count": 2
   },
   {
    "key": "mideast",
@@ -331,42 +405,19 @@
    "note": null,
    "clusters": [
     {
-     "label": "Israeli",
+     "label": "Israeli · Killed",
      "articles": [
       {
-       "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-       "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+       "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-29 07:39"
+       "published_at": "2026-12-29 16:39"
       },
       {
        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
        "source": "BBC World",
        "published_at": "2026-12-27 17:51"
-      },
-      {
-       "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "published_at": "2026-12-27 09:13"
-      }
-     ]
-    },
-    {
-     "label": "Warn · Officials",
-     "articles": [
-      {
-       "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
-       "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-29 10:59"
-      },
-      {
-       "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-       "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-29 09:43"
       }
      ]
     },
@@ -374,21 +425,33 @@
      "label": "More headlines",
      "articles": [
       {
-       "title": "Children in Yemen’s Sanaa live in fear of going to school",
-       "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+       "title": "Israel joining UNICEF board despite killing over 20,000 children",
+       "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-29 07:42"
+       "published_at": "2026-12-29 19:13"
       },
       {
-       "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+       "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
        "source": "Al Jazeera",
-       "published_at": "2026-12-29 05:45"
+       "published_at": "2026-12-29 18:52"
+      },
+      {
+       "title": "Gaza photographer: Wedding photos become reminders of life cut short",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-29 15:50"
+      },
+      {
+       "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+       "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-29 15:32"
       }
      ]
     }
    ],
-   "count": 7
+   "count": 6
   },
   {
    "key": "ukraine",
@@ -397,37 +460,60 @@
    "note": null,
    "clusters": [
     {
-     "label": "Ukraine · Russia",
+     "label": "Russian · Missile",
      "articles": [
       {
-       "title": "Russian attacks kill at least 8, injure 25 across Ukraine over past day as strikes hit Sumy Oblast's energy infrastructure",
-       "url": "https://kyivindependent.com/russian-attacks-kill-at-least-8-injure-25-across-ukraine-over-past-day-as-strikes-hit-sumy-oblasts-energy-infrastructure/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-29 11:12"
+       "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+       "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
+       "published_at": "2026-12-29 16:44"
       },
       {
-       "title": "General Staff: Russia has lost 1,711,000 troops in Ukraine since Feb. 24, 2022",
-       "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-711-000-troops-in-ukraine-since-feb-24-2022/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-29 07:22"
+       "title": "Russian attack on Ukraine kills three people",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-29 16:44"
       },
       {
-       "title": "We asked military experts what to expect from Russia's war in Ukraine in 2027 — here is their outlook",
-       "url": "https://kyivindependent.com/we-asked-military-experts-what-to-expect-from-russias-war-in-ukraine-in-2027-here-is-their-outlook/",
+       "title": "'The worst is now behind them' — Ukraine returns 25 children and teenagers from Russian-occupied territory",
+       "url": "https://kyivindependent.com/the-worst-is-now-behind-them-ukraine-returns-25-children-and-teenagers-from-russian-occupied-territory/",
        "source": "Kyiv Independent",
-       "published_at": "2026-12-29 07:18"
+       "published_at": "2026-12-29 16:00"
       },
       {
-       "title": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president",
-       "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-28 19:17"
+       "title": "Finland boosts air defences after shooting down Russian missile",
+       "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-29 15:53"
       },
       {
-       "title": "European leaders condemn US attack on Cuba, Ukraine highlights Havana's support for Russia",
-       "url": "https://kyivindependent.com/european-leaders-condemn-us-attack-on-cuba-ukraine-highlights-havanas-support-for-russia/",
+       "title": "Former Russian deputy defense minister's sentence increased to 13.5 years after new bribery conviction",
+       "url": "https://kyivindependent.com/former-russian-deputy-defense-ministers-sentence-increased-to-13-5-years-after-new-bribery-conviction/",
        "source": "Kyiv Independent",
-       "published_at": "2026-12-28 19:09"
+       "published_at": "2026-12-29 15:21"
+      }
+     ]
+    },
+    {
+     "label": "Ukraine · Intention",
+     "articles": [
+      {
+       "title": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says",
+       "url": "https://kyivindependent.com/ukraine-war-latest-putin-has-no-intention-of-ending-war-in-next-2-years-ukraines-drone-forces-commander-says/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-29 18:54"
+      },
+      {
+       "title": "Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says",
+       "url": "https://kyivindependent.com/ukraine-russia-to-exchange-1-400-pows-on-last-december-days-trump-says/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-29 18:22"
+      },
+      {
+       "title": "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says",
+       "url": "https://kyivindependent.com/putin-has-no-intention-of-ending-war-in-next-two-years-ukraines-drone-forces-commander-says/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-29 17:12"
       }
      ]
     },
@@ -435,56 +521,33 @@
      "label": "Russia",
      "articles": [
       {
-       "title": "Russia forcibly relocates over 30 civilians from Kinburn Spit after Ukrainian humanitarian mission delivers aid, Ukrainian military says",
-       "url": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-28 22:01"
+       "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC World",
+       "published_at": "2026-12-29 19:53"
       },
       {
-       "title": "Analysis: The year Russia's war hit a dead end on the battlefield",
-       "url": "https://kyivindependent.com/analysis-the-year-russias-war-hit-a-dead-end-on-the-battlefield/",
+       "title": "Terror in Zaporizhzhia: As battlefield gains stall, Russia turns to destroying a city the size of Detroit",
+       "url": "https://kyivindependent.com/why-russia-is-set-on-destroying-zaporizhzhia-a-ukrainian-city-the-size-of-detroit/",
        "source": "Kyiv Independent",
-       "published_at": "2026-12-28 18:56"
+       "published_at": "2026-12-29 15:46"
       }
      ]
     },
     {
-     "label": "Russian · Drone",
+     "label": "More headlines",
      "articles": [
       {
-       "title": "Russian drone attack kills 4 civilians in Kharkiv Oblast",
-       "url": "https://kyivindependent.com/russian-drone-attack-kills-4-civilians-in-kharkiv-oblast/",
+       "title": "10 Ukrainian defense tech companies to watch in 2027",
+       "url": "https://kyivindependent.com/10-ukrainian-defense-tech-companies-to-watch-in-2027/",
        "source": "Kyiv Independent",
-       "published_at": "2026-12-29 02:52"
+       "published_at": "2026-12-29 14:52"
       },
       {
-       "title": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say",
-       "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/",
+       "title": "Kyiv halts most electric public transport services as Russian strikes strain power supply",
+       "url": "https://kyivindependent.com/kyiv-halts-most-electric-public-transport-services-as-russian-strikes-strain-power-supply/",
        "source": "Kyiv Independent",
-       "published_at": "2026-12-28 20:12"
-      },
-      {
-       "title": "Putin admits Russian cruise missile entered Finnish airspace",
-       "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "published_at": "2026-12-28 20:03"
-      }
-     ]
-    },
-    {
-     "label": "Ukrainian",
-     "articles": [
-      {
-       "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-       "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "published_at": "2026-12-29 09:13"
-      },
-      {
-       "title": "700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says",
-       "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-28 17:16"
+       "published_at": "2026-12-29 14:51"
       }
      ]
     }
