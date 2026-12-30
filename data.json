@@ -1,12 +1,12 @@
 {
  "date": "Wednesday 30 December 2026",
- "generated_at": "01:29 UTC",
+ "generated_at": "08:30 UTC",
  "error": null,
- "total_stories": 66,
+ "total_stories": 65,
  "fx": {
   "pair": "EUR/MAD",
   "rate": 10.953,
-  "change_pct": -0.24
+  "change_pct": 0.0
  },
  "lanes": [
   {
@@ -15,6 +15,46 @@
    "icon": "🤖",
    "note": null,
    "clusters": [
+    {
+     "label": "Claude · Silently",
+     "articles": [
+      {
+       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+       "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+       "source": "Hacker News",
+       "published_at": "2026-12-30 04:39"
+      },
+      {
+       "title": "Claude’s office suite is a logical step toward workplace slopification",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+       "source": "Verge AI",
+       "published_at": "2026-12-29 13:00"
+      },
+      {
+       "title": "Anthropic removes Claude feature that silently scanned your devices",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+       "source": "Verge AI",
+       "published_at": "2026-12-29 11:11"
+      }
+     ]
+    },
+    {
+     "label": "Your",
+     "articles": [
+      {
+       "title": "ChatGPT is not your friend",
+       "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+       "source": "Hacker News",
+       "published_at": "2026-12-30 01:09"
+      },
+      {
+       "title": "PlayStation has been training AI on your personal data for months",
+       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+       "source": "Verge AI",
+       "published_at": "2026-12-29 13:57"
+      }
+     ]
+    },
     {
      "label": "Where",
      "articles": [
@@ -33,50 +73,16 @@
      ]
     },
     {
-     "label": "Your",
-     "articles": [
-      {
-       "title": "PlayStation has been training AI on your personal data for months",
-       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-       "source": "Verge AI",
-       "published_at": "2026-12-29 13:57"
-      },
-      {
-       "title": "Anthropic removes Claude feature that silently scanned your devices",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-       "source": "Verge AI",
-       "published_at": "2026-12-29 11:11"
-      }
-     ]
-    },
-    {
-     "label": "Control",
-     "articles": [
-      {
-       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-       "source": "Verge AI",
-       "published_at": "2026-12-28 15:13"
-      },
-      {
-       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-       "source": "HuggingFace",
-       "published_at": "2026-12-21 17:08"
-      }
-     ]
-    },
-    {
      "label": "Flash",
      "articles": [
       {
-       "title": "inclusionAI/Ling-3.3-flash · 594 ♥",
+       "title": "inclusionAI/Ling-3.3-flash · 603 ♥",
        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
        "source": "HF new models",
        "published_at": "2026-12-24 06:30"
       },
       {
-       "title": "tencent/Hy4.1-flash · 683 ♥",
+       "title": "tencent/Hy4.1-flash · 699 ♥",
        "url": "https://huggingface.co/tencent/Hy4.1-flash",
        "source": "HF new models",
        "published_at": "2026-12-22 12:27"
@@ -99,10 +105,10 @@
        "published_at": "2026-12-29 15:45"
       },
       {
-       "title": "Claude’s office suite is a logical step toward workplace slopification",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
        "source": "Verge AI",
-       "published_at": "2026-12-29 13:00"
+       "published_at": "2026-12-28 15:13"
       },
       {
        "title": "I’m ready to hand my inbox over to AI",
@@ -117,34 +123,28 @@
        "published_at": "2026-12-28 12:30"
       },
       {
-       "title": "FermionResearch/Neutrino-2 · 1019 ♥",
+       "title": "FermionResearch/Neutrino-2 · 1045 ♥",
        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
        "source": "HF new models",
        "published_at": "2026-12-23 13:48"
       },
       {
-       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-       "source": "HuggingFace",
-       "published_at": "2026-12-18 00:00"
+       "title": "sand-ai/MAGI-2 · 551 ♥",
+       "url": "https://huggingface.co/sand-ai/MAGI-2",
+       "source": "HF new models",
+       "published_at": "2026-12-20 10:55"
       },
       {
-       "title": "TelegramMessenger/TinyASR · 1968 ♥",
+       "title": "TelegramMessenger/TinyASR · 2265 ♥",
        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
        "source": "HF new models",
        "published_at": "2026-12-17 03:48"
       },
       {
-       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview · 3180 ♥",
+       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview · 3196 ♥",
        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
        "source": "HF new models",
        "published_at": "2026-12-16 13:29"
-      },
-      {
-       "title": "neuphonic/neutts-mini-1 · 774 ♥",
-       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-       "source": "HF new models",
-       "published_at": "2026-12-15 14:57"
       }
      ]
     }
@@ -237,31 +237,59 @@
    "note": null,
    "clusters": [
     {
-     "label": "المغربية",
+     "label": "المغرب",
      "articles": [
       {
-       "title": "مدريد تراقب صعود الموانئ المغربية",
-       "url": "https://www.hespress.com/%d9%85%d8%af%d8%b1%d9%8a%d8%af-%d8%aa%d8%b1%d8%a7%d9%82%d8%a8-%d8%b5%d8%b9%d9%88%d8%af-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%86%d8%a6-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a%d8%a9-1863606.html",
+       "title": "\"ألستوم\" تواكب تحديث سكك المغرب",
+       "url": "https://www.hespress.com/%d8%a3%d9%84%d8%b3%d8%aa%d9%88%d9%85-%d8%aa%d9%88%d8%a7%d9%83%d8%a8-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%b3%d9%83%d9%83-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1863409.html",
        "source": "Hespress",
-       "published_at": "2026-12-30 01:19"
+       "published_at": "2026-12-30 06:21"
       },
       {
-       "title": "أجزاء المحركات والمولدات .. المغرب يرفع الصادرات بأكثر من 4 أضعاف",
-       "url": "https://www.hespress.com/%d8%a3%d8%ac%d8%b2%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%ad%d8%b1%d9%83%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d9%88%d9%84%d8%af%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d9%81%d8%b9-1863837.html",
+       "title": "المغرب بين موسكو وواشنطن .. وثائق تكشف معركة السيادة بعد الاستقلال",
+       "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a8%d9%8a%d9%86-%d9%85%d9%88%d8%b3%d9%83%d9%88-%d9%88%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d9%88%d8%ab%d8%a7%d8%a6%d9%82-%d8%aa%d9%83%d8%b4%d9%81-%d9%85-1863437.html",
        "source": "Hespress",
-       "published_at": "2026-12-30 01:00"
+       "published_at": "2026-12-30 05:00"
       },
       {
-       "title": "مخزون السمك يزيد بسواحل المغرب",
-       "url": "https://www.hespress.com/%d9%85%d8%ae%d8%b2%d9%88%d9%86-%d8%a7%d9%84%d8%b3%d9%85%d9%83-%d9%8a%d8%b2%d9%8a%d8%af-%d8%a8%d8%b3%d9%88%d8%a7%d8%ad%d9%84-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1863579.html",
+       "title": "مليار يورو قيمة صادرات الخضر والفواكه المغربية إلى إسبانيا في 9 أشهر",
+       "url": "https://www.hespress.com/%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d9%8a%d9%88%d8%b1%d9%88-%d9%82%d9%8a%d9%85%d8%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%ae%d8%b6%d8%b1-%d9%88%d8%a7%d9%84%d9%81%d9%88%d8%a7%d9%83%d9%87-1863826.html",
        "source": "Hespress",
-       "published_at": "2026-12-29 23:46"
+       "published_at": "2026-12-30 04:00"
+      }
+     ]
+    },
+    {
+     "label": "بالمغرب",
+     "articles": [
+      {
+       "title": "توقعات طقس اليوم الأربعاء بالمغرب",
+       "url": "https://www.hespress.com/%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%b7%d9%82%d8%b3-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%a3%d8%b1%d8%a8%d8%b9%d8%a7%d8%a1-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-111-1863721.html",
+       "source": "Hespress",
+       "published_at": "2026-12-30 07:09"
       },
       {
-       "title": "خيوط شبكة مخدرات تمتد إلى المغرب",
-       "url": "https://www.hespress.com/%d8%ae%d9%8a%d9%88%d8%b7-%d8%b4%d8%a8%d9%83%d8%a9-%d9%85%d8%ae%d8%af%d8%b1%d8%a7%d8%aa-%d8%aa%d9%85%d8%aa%d8%af-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1863823.html",
+       "title": "قفزة للقاحات الهند والصين بالمغرب",
+       "url": "https://www.hespress.com/%d9%82%d9%81%d8%b2%d8%a9-%d9%84%d9%84%d9%82%d8%a7%d8%ad%d8%a7%d8%aa-%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%88%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1863858.html",
        "source": "Hespress",
-       "published_at": "2026-12-29 23:20"
+       "published_at": "2026-12-30 02:53"
+      }
+     ]
+    },
+    {
+     "label": "جديدة",
+     "articles": [
+      {
+       "title": "اضطرابات مضيق هرمز تهدد الاقتصاد المغربي بمخاطر جديدة في 2027",
+       "url": "https://www.hespress.com/%d8%a7%d8%b6%d8%b7%d8%b1%d8%a7%d8%a8%d8%a7%d8%aa-%d9%85%d8%b6%d9%8a%d9%82-%d9%87%d8%b1%d9%85%d8%b2-%d8%aa%d9%87%d8%af%d8%af-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d8%ba-1863104.html",
+       "source": "Hespress",
+       "published_at": "2026-12-30 06:00"
+      },
+      {
+       "title": "بعيدا عن أوكرانيا وإيران .. نزاعات حدودية تنذر بحروب جديدة في 2027",
+       "url": "https://www.hespress.com/%d8%a8%d8%b9%d9%8a%d8%af%d8%a7-%d8%b9%d9%86-%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a%d8%a7-%d9%88%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d9%86%d8%b2%d8%a7%d8%b9%d8%a7%d8%aa-1863588.html",
+       "source": "Hespress",
+       "published_at": "2026-12-30 03:00"
       }
      ]
     },
@@ -283,8 +311,44 @@
      ]
     },
     {
-     "label": "Toujours",
+     "label": "More headlines",
      "articles": [
+      {
+       "title": "تأخر أداء \"لافينييت\" يرفع الذعائر .. والغرامات قد تعادل 100 في المائة",
+       "url": "https://www.hespress.com/%d8%aa%d8%a3%d8%ae%d8%b1-%d8%a3%d8%af%d8%a7%d8%a1-%d9%84%d8%a7%d9%81%d9%8a%d9%86%d9%8a%d9%8a%d8%aa-%d9%8a%d8%b1%d9%81%d8%b9-%d8%a7%d9%84%d8%b0%d8%b9%d8%a7%d8%a6%d8%b1-%d9%88%d8%a7%d9%84%d8%ba-1863613.html",
+       "source": "Hespress",
+       "published_at": "2026-12-30 08:00"
+      },
+      {
+       "title": "دروس الحرب الروسية الأوكرانية تضع الجيوش التقليدية أمام تحديات البقاء",
+       "url": "https://www.hespress.com/%d8%af%d8%b1%d9%88%d8%b3-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%88%d8%b3%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d8%b6%d8%b9-%d8%a7%d9%84%d8%ac-1863599.html",
+       "source": "Hespress",
+       "published_at": "2026-12-30 07:00"
+      },
+      {
+       "title": "لندن والرباط ترفعان قيمة المبادلات",
+       "url": "https://www.hespress.com/%d9%84%d9%86%d8%af%d9%86-%d9%88%d8%a7%d9%84%d8%b1%d8%a8%d8%a7%d8%b7-%d8%aa%d8%b1%d9%81%d8%b9%d8%a7%d9%86-%d9%82%d9%8a%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d8%a8%d8%a7%d8%af%d9%84%d8%a7%d8%aa-1863875.html",
+       "source": "Hespress",
+       "published_at": "2026-12-30 05:29"
+      },
+      {
+       "title": "قدرات طاقية واعدة في سدود المملكة",
+       "url": "https://www.hespress.com/%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%b7%d8%a7%d9%82%d9%8a%d8%a9-%d9%88%d8%a7%d8%b9%d8%af%d8%a9-%d9%81%d9%8a-%d8%b3%d8%af%d9%88%d8%af-%d8%a7%d9%84%d9%85%d9%85%d9%84%d9%83%d8%a9-1863400.html",
+       "source": "Hespress",
+       "published_at": "2026-12-30 04:24"
+      },
+      {
+       "title": "عقود تأمين تسائل مؤسسات عمومية",
+       "url": "https://www.hespress.com/%d8%b9%d9%82%d9%88%d8%af-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%aa%d8%b3%d8%a7%d8%a6%d9%84-%d9%85%d8%a4%d8%b3%d8%b3%d8%a7%d8%aa-%d8%b9%d9%85%d9%88%d9%85%d9%8a%d8%a9-1863482.html",
+       "source": "Hespress",
+       "published_at": "2026-12-30 03:34"
+      },
+      {
+       "title": "“Le public marocain n’intéresse pas Nabil Ayouch” : Loubna Abidar répond à Fatima Ouchay",
+       "url": "https://telquel.ma/instant-t/2026/12/29/le-public-marocain-ninteresse-pas-nabil-ayouch-loubna-abidar-repond-a-fatima-ouchay_2025270/",
+       "source": "TelQuel",
+       "published_at": "2026-12-29 17:07"
+      },
       {
        "title": "Cuba : réunion du Conseil de sécurité de l'ONU, l'île toujours sous la menace américaine",
        "url": "https://telquel.ma/instant-t/2026/12/29/cuba-reunion-du-conseil-de-securite-de-lonu-lile-toujours-sous-la-menace-americaine_2025263/",
@@ -296,65 +360,6 @@
        "url": "https://telquel.ma/instant-t/2026/12/29/prescolaire-500-dirhams-de-hausse-mais-le-statut-des-educateurs-toujours-en-suspens_2025234/",
        "source": "TelQuel",
        "published_at": "2026-12-29 15:10"
-      }
-     ]
-    },
-    {
-     "label": "More headlines",
-     "articles": [
-      {
-       "title": "مغاربة يحسنون رصد الورم الدماغي",
-       "url": "https://www.hespress.com/%d9%85%d8%ba%d8%a7%d8%b1%d8%a8%d8%a9-%d9%8a%d8%ad%d8%b3%d9%86%d9%88%d9%86-%d8%b1%d8%b5%d8%af-%d8%a7%d9%84%d9%88%d8%b1%d9%85-%d8%a7%d9%84%d8%af%d9%85%d8%a7%d8%ba%d9%8a-1863625.html",
-       "source": "Hespress",
-       "published_at": "2026-12-30 00:44"
-      },
-      {
-       "title": "أخوماش يتطلع إلى التألق مع فالنسيا",
-       "url": "https://www.hespress.com/%d8%a3%d8%ae%d9%88%d9%85%d8%a7%d8%b4-%d9%8a%d8%a4%d9%83%d8%af-%d8%a7%d9%84%d8%ac%d8%a7%d9%87%d8%b2%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d8%af%d9%86%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%b0%d9%87%d9%86%d9%8a-1863900.html",
-       "source": "Hespress",
-       "published_at": "2026-12-30 00:30"
-      },
-      {
-       "title": "جامعة كرة السلة تستعد لكأس العرش",
-       "url": "https://www.hespress.com/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d8%b3%d9%84%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d8%b9%d8%b1%d8%b4-1863834.html",
-       "source": "Hespress",
-       "published_at": "2026-12-30 00:22"
-      },
-      {
-       "title": "الرحلات الجوية نحو مراكش ترتفع بحوالي 10% مع احتفالات رأس السنة",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%b1%d8%ad%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d9%88%d9%8a%d8%a9-%d9%86%d8%ad%d9%88-%d9%85%d8%b1%d8%a7%d9%83%d8%b4-%d8%aa%d8%b1%d8%aa%d9%81%d8%b9-%d8%a8%d8%ad%d9%88%d8%a7%d9%84%d9%8a-10-1863573.html",
-       "source": "Hespress",
-       "published_at": "2026-12-30 00:00"
-      },
-      {
-       "title": "\"إعفاءات كوكوس\" تغيب عن\"الاستقلال\"",
-       "url": "https://www.hespress.com/%d8%b1%d8%ba%d9%85-%d8%ac%d8%af%d9%84-%d8%a5%d8%b9%d9%81%d8%a7%d8%a1%d8%a7%d8%aa-%d9%83%d9%88%d9%83%d9%88%d8%b3-%d9%82%d9%8a%d8%a7%d8%af%d8%a9-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa-1863881.html",
-       "source": "Hespress",
-       "published_at": "2026-12-29 23:40"
-      },
-      {
-       "title": "العقل المركزي المغربي",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%b9%d9%82%d9%84-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d9%88%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%aa%d8%af-1863863.html",
-       "source": "Hespress",
-       "published_at": "2026-12-29 23:36"
-      },
-      {
-       "title": "الحدادي وسديل يغادران نهضة بركان",
-       "url": "https://www.hespress.com/%d8%a7%d9%84%d8%ad%d8%af%d8%a7%d8%af%d9%8a-%d9%88%d8%b3%d8%af%d9%8a%d9%84-%d9%8a%d8%ba%d8%a7%d8%af%d8%b1%d8%a7%d9%86-%d9%86%d9%87%d8%b6%d8%a9-%d8%a8%d8%b1%d9%83%d8%a7%d9%86-1863819.html",
-       "source": "Hespress",
-       "published_at": "2026-12-29 23:24"
-      },
-      {
-       "title": "صعود اليمين المتطرف",
-       "url": "https://www.hespress.com/%d8%b5%d8%b9%d9%88%d8%af-%d8%a7%d9%84%d9%8a%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%aa%d8%b7%d8%b1%d9%81-%d9%81%d9%8a-%d8%a7%d9%88%d8%b1%d9%88%d8%a8%d8%a7-1863870.html",
-       "source": "Hespress",
-       "published_at": "2026-12-29 23:20"
-      },
-      {
-       "title": "“Le public marocain n’intéresse pas Nabil Ayouch” : Loubna Abidar répond à Fatima Ouchay",
-       "url": "https://telquel.ma/instant-t/2026/12/29/le-public-marocain-ninteresse-pas-nabil-ayouch-loubna-abidar-repond-a-fatima-ouchay_2025270/",
-       "source": "TelQuel",
-       "published_at": "2026-12-29 17:07"
       },
       {
        "title": "Défense : le Maroc veut revoir les règles du jeu pour attirer les industriels étrangers",
@@ -374,18 +379,35 @@
    "note": null,
    "clusters": [
     {
-     "label": "",
+     "label": "Brand · Gorredijk",
      "articles": [
       {
-       "title": "LIVE Premier League | Duur puntenverlies Manchester City in strijd om Engelse landstitel, morgen Arsenal in actie",
-       "url": "https://www.telegraaf.nl/sport/voetbal/live-premier-league-duur-puntenverlies-manchester-city-in-strijd-om-engelse-landstitel-morgen-arsenal-in-actie/166841701.html",
+       "title": "Video | Brandweer bestrijdt vuur bij grote brand in loods Gorredijk",
+       "url": "https://www.nu.nl/333665/video/brandweer-bestrijdt-vuur-bij-grote-brand-in-loods-gorredijk.html",
+       "source": "NU.nl",
+       "published_at": "2026-12-30 08:28"
+      },
+      {
+       "title": "Loods met boten en caravans in Friese Gorredijk door brand verwoest",
+       "url": "https://www.telegraaf.nl/binnenland/loods-met-boten-en-caravans-in-friese-gorredijk-door-brand-verwoest/166871982.html",
+       "source": "de Telegraaf",
+       "published_at": "2026-12-30 04:52"
+      }
+     ]
+    },
+    {
+     "label": "More headlines",
+     "articles": [
+      {
+       "title": "LIVE Premier League | Duur puntenverlies Manchester City in strijd om Engelse landstitel, Arsenal woensdagavond in actie",
+       "url": "https://www.telegraaf.nl/sport/voetbal/live-premier-league-duur-puntenverlies-manchester-city-in-strijd-om-engelse-landstitel-arsenal-woensdagavond-in-actie/166841701.html",
        "source": "de Telegraaf",
        "published_at": "2026-12-29 22:22"
       }
      ]
     }
    ],
-   "count": 1
+   "count": 3
   },
   {
    "key": "mideast",
@@ -394,30 +416,25 @@
    "note": null,
    "clusters": [
     {
-     "label": "Iran",
+     "label": "",
      "articles": [
       {
-       "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+       "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+       "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-30 07:24"
+      },
+      {
+       "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+       "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+       "source": "Al Jazeera",
+       "published_at": "2026-12-30 02:30"
+      },
+      {
+       "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
        "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
        "source": "Al Jazeera",
        "published_at": "2026-12-30 00:00"
-      },
-      {
-       "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-       "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-29 23:42"
-      }
-     ]
-    },
-    {
-     "label": "Held",
-     "articles": [
-      {
-       "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-29 23:12"
       },
       {
        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -426,32 +443,9 @@
        "published_at": "2026-12-27 17:51"
       }
      ]
-    },
-    {
-     "label": "More headlines",
-     "articles": [
-      {
-       "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-29 21:39"
-      },
-      {
-       "title": "Israel joining UNICEF board despite killing over 20,000 children",
-       "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-29 19:13"
-      },
-      {
-       "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-29 18:52"
-      }
-     ]
     }
    ],
-   "count": 7
+   "count": 4
   },
   {
    "key": "ukraine",
@@ -460,22 +454,22 @@
    "note": null,
    "clusters": [
     {
-     "label": "Russia · Attack",
+     "label": "Russia · Ukraine",
      "articles": [
       {
-       "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC World",
-       "published_at": "2026-12-30 01:21"
+       "title": "General Staff: Russia has lost 1,713,144 troops in Ukraine since Feb. 24, 2022",
+       "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-713-144-troops-in-ukraine-since-feb-24-2022/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-30 07:23"
       },
       {
-       "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-       "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-       "source": "Al Jazeera",
-       "published_at": "2026-12-29 23:24"
+       "title": "Russia's Arctic LNG fleet is empty with nowhere to go days before EU ban",
+       "url": "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-30 05:00"
       },
       {
-       "title": "Russia injures 3 in ballistic missile attack on Kyiv hours before New Year's ceasefire begins",
+       "title": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
        "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
        "source": "Kyiv Independent",
        "published_at": "2026-12-29 23:18"
@@ -495,7 +489,7 @@
      ]
     },
     {
-     "label": "Ukraine · Next",
+     "label": "Ukraine · Putin",
      "articles": [
       {
        "title": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says",
@@ -518,8 +512,14 @@
      ]
     },
     {
-     "label": "Russian · Missile",
+     "label": "Russian · Strikes",
      "articles": [
+      {
+       "title": "Court sentences man to 15 years in prison for attempting to coordinate Russian strikes on military targets in Rivne",
+       "url": "https://kyivindependent.com/court-sentences-man-to-15-years-in-prison-for-attempting-to-coordinate-russian-strikes-on-military-targets-in-rivne/",
+       "source": "Kyiv Independent",
+       "published_at": "2026-12-30 04:53"
+      },
       {
        "title": "Ukrainian missile reportedly strikes southern Russian air base",
        "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/",
@@ -531,12 +531,6 @@
        "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
        "source": "BBC World",
        "published_at": "2026-12-29 16:44"
-      },
-      {
-       "title": "Former Russian deputy defense minister's sentence increased to 13.5 years after new bribery conviction",
-       "url": "https://kyivindependent.com/former-russian-deputy-defense-ministers-sentence-increased-to-13-5-years-after-new-bribery-conviction/",
-       "source": "Kyiv Independent",
-       "published_at": "2026-12-29 15:21"
       }
      ]
     },
